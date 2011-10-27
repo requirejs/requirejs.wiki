@@ -17,11 +17,11 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 ## <a href="#official" name="official">Official Plugins</a>
 
  - [domReady](http://requirejs.org/docs/api.html#pageload) by James Burke
-   - Waits for the DOM to be ready for modifications.
+   - Waits for the DOM to be ready for modifications. Includes domReady.withResources(), which is RequireJS-specific. However the basic domReady plugin should be usable in other AMD loaders.
  - [i18n](http://requirejs.org/docs/api.html#i18n) by James Burke
    - Localization plugin. Loads dependencies based on the locale.
  - [order](http://requirejs.org/docs/api.html#order) by James Burke
-   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence.
+   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. **Warning** only works with RequireJS, not other AMD loaders.
  - [text](http://requirejs.org/docs/api.html#text) by James Burke
    - Loads dependencies as plain text files.
 
