@@ -9,6 +9,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
  - [Official Plugins](#official)
  - [File Type](#file_type)
+ - [Templating](#templating)
  - [Unit Test](#unit_test)
  - [Script Helpers](#script)
 
