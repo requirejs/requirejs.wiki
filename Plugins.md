@@ -1,6 +1,6 @@
 RequireJS allows you to write loader plugins that can load different types of resources as dependencies, and even include the dependencies in optimized builds.
 
-Some plugins may also work with other AMD loaders like [curl](https://github.com/unscriptable/curl) and [backdraft](http://bdframework.org/bdLoad/docs/bdLoad-tutorial/bdLoad-tutorial.html), compatibility isn't ensured tho, some plugins may require access to RequireJS internal methods to work.
+Some plugins may also work with other AMD loaders like [curl](https://github.com/unscriptable/curl) and [backdraft](http://bdframework.org/bdLoad/docs/bdLoad-tutorial/bdLoad-tutorial.html), compatibility isn't ensured though, some plugins may require access to RequireJS internal methods to work.
 
 For info about how to use and/or write plugins, [check the documentation](http://requirejs.org/docs/plugins.html).
 
@@ -21,7 +21,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [i18n](http://requirejs.org/docs/api.html#i18n) by James Burke
    - Localization plugin. Loads dependencies based on the locale.
  - [order](http://requirejs.org/docs/api.html#order) by James Burke
-   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. **Warning** only works with RequireJS, not other AMD loaders.
+   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. Only works with RequireJS, not other AMD loaders.
  - [text](http://requirejs.org/docs/api.html#text) by James Burke
    - Loads dependencies as plain text files.
 
