@@ -1,1 +1,2 @@
-Welcome to the requirejs wiki!
+ - [Plugins List](https://github.com/jrburke/requirejs/wiki/Plugins)
+ - [RequireJS project page](http://requirejs.org) (external)
