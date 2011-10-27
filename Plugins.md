@@ -1,0 +1,47 @@
+RequireJS allows you to write loader plugins that can load different types of resources as dependencies, and even include the dependencies in optimized builds.
+
+For details about how to use plugins and how to write your own, [check the documentation](http://requirejs.org/docs/plugins.html).
+
+
+# List of plugins curated by the community
+
+ - [Official Plugins](#official)
+ - [File Type](#file_type)
+ - [Unit Test](#unit_test)
+ - [Script Helpers](#script)
+
+
+## <a href="#official" name="official">Official Plugins</a>
+
+ - [i18n](http://requirejs.org/docs/api.html#i18n) by James Burke
+   - Localization plugin. Loads dependencies based on the locale.
+ - [order](http://requirejs.org/docs/api.html#order) by James Burke
+   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence.
+ - [text](http://requirejs.org/docs/api.html#text) by James Burke
+   - Loads dependencies as plain text files.
+
+
+## <a href="#file_type" name="file_type">File type</a>
+
+ - [cs](https://github.com/jrburke/require-cs) by James Burke
+   - Load CoffeeScript files and also compiles modules into JavaScript during optimization.
+ - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
+   - Loads image files.
+ - [json](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
+   - Loads JSON files and parses it. (depends on the `text!` plugin)
+
+
+## <a href="#unit_test" name="unit_test">Unit test</a>
+
+ - [factory](https://github.com/tigbro/requirejs-factory-plugin) by Tobias Bosch
+   - Allow calling the module factory function multiple times passing different mock objects.
+
+
+## <a href="#script" name="script">Script helpers</a>
+
+ - [async](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
+   - Load asynchronous scripts (e.g. Google Maps).
+ - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
+   - Load scripts without appending the ".js" extension, useful for dynamic scripts.
+ - [mootools](https://github.com/xsokev/mootools-requirejs-plugin) by Kevin Armstrong
+   - Load mootools classes.
