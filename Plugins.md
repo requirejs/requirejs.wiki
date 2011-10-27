@@ -1,6 +1,6 @@
 RequireJS allows you to write loader plugins that can load different types of resources as dependencies, and even include the dependencies in optimized builds.
 
-For details about how to use plugins and how to write your own, [check the documentation](http://requirejs.org/docs/plugins.html).
+For info about how to use and/or write plugins, [check the documentation](http://requirejs.org/docs/plugins.html).
 
 
 # List of plugins curated by the community
