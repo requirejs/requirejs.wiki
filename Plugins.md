@@ -37,7 +37,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 ## <a href="#templating" name="templating">Templating</a>
 
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
-   - For [Jade](http://jade-lang.com/) templates.
+   - For [jade](http://jade-lang.com/) templates.
  - [sc-handlebars](https://github.com/SlexAxton/sc-handlebars) by Alex Sexton
    - For Sproutcore Handlebars Templates
 
