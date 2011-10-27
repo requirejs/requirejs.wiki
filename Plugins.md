@@ -15,13 +15,14 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
 ## <a href="#official" name="official">Official Plugins</a>
 
+ - [domReady](http://requirejs.org/docs/api.html#pageload) by James Burke
+   - Waits for the DOM to be ready for modifications.
  - [i18n](http://requirejs.org/docs/api.html#i18n) by James Burke
    - Localization plugin. Loads dependencies based on the locale.
  - [order](http://requirejs.org/docs/api.html#order) by James Burke
    - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence.
  - [text](http://requirejs.org/docs/api.html#text) by James Burke
    - Loads dependencies as plain text files.
-
 
 ## <a href="#file_type" name="file_type">File type</a>
 
@@ -32,6 +33,12 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [json](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads JSON files and parses it. (depends on the `text!` plugin)
 
+## <a href="#templating" name="templating">Templating</a>
+
+ - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
+   - For [Jade](http://jade-lang.com/) templates.
+ - [sc-handlebars](https://github.com/SlexAxton/sc-handlebars) by Alex Sexton
+   - For Sproutcore Handlebars Templates
 
 ## <a href="#unit_test" name="unit_test">Unit test</a>
 
