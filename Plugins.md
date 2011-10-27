@@ -1,5 +1,7 @@
 RequireJS allows you to write loader plugins that can load different types of resources as dependencies, and even include the dependencies in optimized builds.
 
+Some plugins may also work with other AMD loaders like [curl](https://github.com/unscriptable/curl) and [backdraft](http://bdframework.org/bdLoad/docs/bdLoad-tutorial/bdLoad-tutorial.html), compatibility isn't ensured tho, some plugins may require access to RequireJS internal methods to work.
+
 For info about how to use and/or write plugins, [check the documentation](http://requirejs.org/docs/plugins.html).
 
 
