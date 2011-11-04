@@ -38,8 +38,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
    - For [jade](http://jade-lang.com/) templates.
- - [sc-handlebars](https://github.com/SlexAxton/sc-handlebars) by Alex Sexton
-   - For Sproutcore Handlebars Templates
+ - [handlebars](https://github.com/SlexAxton/require-handlebars-plugin) and [sc-handlebars](https://github.com/SlexAxton/sc-handlebars) by Alex Sexton
+   - For (Sproutcore) Handlebars Templates
  - [micro-templates](https://github.com/ZeeAgency/requirejs-tpl) by Julien Cabanès
    - Uses [underscorejs](http://documentcloud.github.com/underscore/#template) micro-templates implementation.
 
