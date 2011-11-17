@@ -53,7 +53,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 ## <a href="#script" name="script">Script helpers</a>
 
  - [async](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
-   - Load asynchronous scripts (e.g. Google Maps).
+   - Load asynchronous scripts (e.g. Google Maps) and also for JSONP.
  - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load scripts without appending the ".js" extension, useful for dynamic scripts.
  - [mootools](https://github.com/xsokev/mootools-requirejs-plugin) by Kevin Armstrong
