@@ -29,10 +29,12 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
  - [cs](https://github.com/jrburke/require-cs) by James Burke
    - Load CoffeeScript files and also compiles modules into JavaScript during optimization.
+ - [font](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
+   - Loads web fonts using the [WebFont Loader API](https://code.google.com/apis/webfonts/docs/webfont_loader.html).
  - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads image files.
  - [json](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
-   - Loads JSON files and parses it. (depends on the `text!` plugin)
+   - Loads JSON files and parses it.
 
 ## <a href="#templating" name="templating">Templating</a>
 
@@ -55,7 +57,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [async](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load asynchronous scripts (e.g. Google Maps) and also for JSONP.
  - [goog](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
-   - Load Google APIs asynchronously (depends on `async!` plugin).
+   - Load [Google APIs](http://code.google.com/apis/loader/) asynchronously.
  - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load scripts without appending the ".js" extension, useful for dynamic scripts.
  - [mootools](https://github.com/xsokev/mootools-requirejs-plugin) by Kevin Armstrong
