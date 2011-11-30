@@ -2,7 +2,7 @@ Here are some things to consider when updating an existing web library to option
 
 * [Providing a global](#global)
 * [Register as an anonymous module](#anon)
-* [Code suggstions](#suggestions)
+* [Code suggestions](#suggestions)
 
 
 ## Providing a global <a name="global"></name>
@@ -54,7 +54,7 @@ So, to ease into AMD loading on the web, base libraries like jQuery and undersco
 
 For your code, please always start with an anonymous define() call, and then if there is a problem in practice, a named call can be considered. However, most code should be just fine with an anonymous call.
 
-## Code suggstions <a name="suggestions"></name>
+## Code suggestions <a name="suggestions"></name>
 
 The [umdjs/umd](https://github.com/umdjs/umd) project has some code suggestions for different scenarios, but these forms are suggested for most web based libraries:
 
