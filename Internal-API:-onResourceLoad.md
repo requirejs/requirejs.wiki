@@ -2,7 +2,7 @@ RequireJS has an internal hook that can be used to get notifications of when a m
 
 This is considered a private API, **subject to change at any time**. If you build on it, it is best to contact the [requirejs list](http://groups.google.com/group/requirejs), and **[add your name below](#notify)** so that you can be notified of changes.
 
-By using this API, you are signing up for future maintenance and changes.
+Note that you will only be notified about changes to the call signature for `onResourceLoad`, and not about changes to the arguments that are passed to the function. By using this API, you are signing up for future maintenance and changes. It is best if you start watching the commits to the project to make sure they do not affect you.
 
 This API is used by the [requirejs optimizer](https://github.com/jrburke/r.js) to trace dependencies for a build.
 
@@ -21,6 +21,24 @@ You do not need to return any value from the function. The return value is not u
 
 Arguments to `onResourceLoad`:
 
+#### context
+
+Object. This is the internal state object used by RequireJS to store all exported values and loader state. You can mostly ignore it.
+
+#### map
+
+Object. This is information about the module ID for the module that just came into existence. Properties on this object:
+
+* **prefix**: String. The name/module ID of any loader plugin that was used for this resource. It will be a normalized name -- an absolute ID, not a relative ID. This value will be null for a plain JS module.
+* **name**: String. The normalized name (it will be an absolute ID, not a relative ID) for this module. If this is a plugin resource, it is just the plugin resource name.
+* **parentMap**: Object. The map object used to resolve a relative ID for this module. Can be null, but if it exists it has the same structure as this map object.
+* **url**: String. The URL used to retrieve the resource. It may be a relative path.
+* **originalName**: String. The original name of the module as it was loaded. For the module ID of a newly created module, this is likely the same as `fullName`.
+* **fullName**: String. This is `prefix!name` if there is a `prefix` value, otherwise just `name`.
+
+#### depArray
+
+Array. An array of dependencies that were specified for the module. Each item of the array is a string that is the normalized name (the absolute module ID, not a relative ID) of the dependency.
 
 ### Load after require.js
 
