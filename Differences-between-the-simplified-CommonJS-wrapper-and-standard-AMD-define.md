@@ -80,7 +80,7 @@ More info about the [Simplified CJS Wrapper at RequireJS documentation](http://r
           than registers module as returned value or as value set as
           `module.exports` or the `exports` object itself.
     2. If not, execute definition function and register module as returned
-       value.
+       value. (standard AMD without any dependencies)
 
 
 ## Notes about synchronous `require()`
