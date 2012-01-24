@@ -6,8 +6,21 @@ define and the simplified CommonJS wrapper, both ways can be used on the same
 project and toggled at will, but it's important to understand how both patterns
 differs and the problems that may arise.
 
+---
 
-## Standard AMD define
+## <a href="#toc" name="toc">Table of Contents</a>
+
+ - [Standard AMD define](#standard)
+ - [Simplified CommonJS wrapper](#cjs)
+ - [Notes about synchronous `require()`](#sync-require)
+ - [Magic modules](#magic)
+   - [exports](#exports)
+   - [module](#module)
+   - [require](#require)
+
+---
+
+## <a href="#standard" name="standard">Standard AMD define</a>
 
 The basic definition of an AMD module is like this:
 
@@ -42,7 +55,10 @@ page](http://requirejs.org/docs/api.html#defdep)
     the value returned by the definition function.
 
 
-## Simplified CommonJS wrapper
+---
+
+
+## <a href="#cjs" name="cjs">Simplified CommonJS wrapper</a>
 
 If you prefer to author your modules as if it was a CommonJS module (specially
 if you have a very large dependency array) you can use the simplified CommonJS
@@ -83,7 +99,10 @@ More info about the [Simplified CJS Wrapper at RequireJS documentation](http://r
        value. (standard AMD without any dependencies)
 
 
-## Notes about synchronous `require()`
+---
+
+
+## <a href="#sync-require" name="sync-require">Notes about synchronous `require()`</a>
 
 On a *standard* AMD module you can use a synchronous `require()` as long as the
 module was already registered for that *context*, lets suppose we have
@@ -143,13 +162,15 @@ define(function(require){
 });
 ```
 
+---
 
-## Magic modules
+
+## <a href="#magic" name="magic">Magic modules</a>
 
 The special modules `require`, `exports` and `module` are also available for
 standard AMD modules.
 
-### exports
+### <a href="#exports" name="exports">exports</a>
 
 ```js
 define(['exports'], function(exports){
@@ -164,7 +185,7 @@ define(['exports'], function(exports){
 Properties added to the `exports` object will be on the public interface of the
 module, no need to return any value.
 
-### module
+### <a href="#module" name="module">module</a>
 
 This module gives you information about the module ID and location of the current module:
 
@@ -175,7 +196,7 @@ define(['module'], function(module){
 });
 ```
 
-### require
+### <a href="#require" name="require">require</a>
 
 The previous examples used the `require` module to load other dependencies but
 it also contains.
@@ -188,3 +209,4 @@ it also contains.
 If you have more questions check [RequireJS mailing
 list](http://groups.google.com/group/requirejs) and the **#requirejs** IRC
 channel on [freenode.net](http://webchat.freenode.net/).
+
