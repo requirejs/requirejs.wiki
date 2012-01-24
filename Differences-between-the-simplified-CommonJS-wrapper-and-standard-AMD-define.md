@@ -60,7 +60,7 @@ define(function(require, exports, module){
 });
 ```
 
-**A module is only threated as a CJS module if it doesn't contain a dependency
+**A module is only treated as a CJS module if it doesn't contain a dependency
 array and the definition function contain at least one parameter.**
 
 More info about the [Simplified CJS Wrapper at RequireJS documentation](http://requirejs.org/docs/api.html#cjsmodule).
