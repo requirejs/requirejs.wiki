@@ -166,36 +166,22 @@ module, no need to return any value.
 
 ### module
 
-You can also use the `module.exports` to set the exposed object (like node.js):
+This module gives you information about the module ID and location of the current module:
 
 ```js
 define(['module'], function(module){
-    module.exports = {
-        foo : 'bar',
-        lorem : function(){
-            console.log('ipsum');
-        }
-    };
+    console.log(module.id);
+    console.log(module.uri);
 });
 ```
-
-The module `module` also contains the properties: `module.uri` and
-`module.id`.
 
 ### require
 
 The previous examples used the `require` module to load other dependencies but
-it also contains a few helper methods and properties.
+it also contains.
 
- - `require.isBrowser` : Boolean value, will be `true` if environmet contains
-   `window`, `navigator` and `document` objects.
  - `require.toUrl(moduleName)` : It will return a full path to the resource,
    obeying any RequireJS configuration.
- - `require.defined(moduleName)` : Returns `true` if the module has already been
-   loaded and defined. 
- - `require.specified(moduleName)` : Returns `true` if the module has already been
-   requested or is in the process of loading and should be available at some
-   point.
 
 -----
 
