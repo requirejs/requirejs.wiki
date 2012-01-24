@@ -143,6 +143,62 @@ define(function(require){
 });
 ```
 
+
+## Magic modules
+
+The special modules `require`, `exports` and `module` are also available for
+standard AMD modules.
+
+### exports
+
+```js
+define(['exports'], function(exports){
+    //add properties to the exports object as if the module was a CJS module
+    exports.foo = 'bar';
+    exports.lorem = function(){
+        console.log('ipsum');
+    };
+});
+```
+
+Properties added to the `exports` object will be on the public interface of the
+module, no need to return any value.
+
+### module
+
+You can also use the `module.exports` to set the exposed object (like node.js):
+
+```js
+define(['module'], function(module){
+    module.exports = {
+        foo : 'bar',
+        lorem : function(){
+            console.log('ipsum');
+        }
+    };
+});
+```
+
+The module `module` also contains the properties: `module.uri` and
+`module.id`.
+
+### require
+
+The previous examples used the `require` module to load other dependencies but
+it also contains a few helper methods and properties.
+
+ - `require.isBrowser` : Boolean value, will be `true` if environmet contains
+   `window`, `navigator` and `document` objects.
+ - `require.toUrl(moduleName)` : It will return a full path to the resource,
+   obeying any RequireJS configuration.
+ - `require.defined(moduleName)` : Returns `true` if the module has already been
+   loaded and defined. 
+ - `require.specified(moduleName)` : Returns `true` if the module has already been
+   requested or is in the process of loading and should be available at some
+   point.
+
+-----
+
 If you have more questions check [RequireJS mailing
 list](http://groups.google.com/group/requirejs) and the **#requirejs** IRC
 channel on [freenode.net](http://webchat.freenode.net/).
