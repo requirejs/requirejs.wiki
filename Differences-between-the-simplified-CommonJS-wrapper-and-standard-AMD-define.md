@@ -68,7 +68,7 @@ More info about the [Simplified CJS Wrapper at RequireJS documentation](http://r
 ### How does it work?
 
  1. RequireJS checks if `define` was called without a dependency array.
- 2. Than it checks if the definition function contains any parameters by
+ 2. Then it checks if the definition function contains any parameters by
     reading `Function.prototype.length`.
     1. If it contains, treats the module as CJS:
        1. Call `Function.prototype.toString()` and read all the synchronous
@@ -77,7 +77,7 @@ More info about the [Simplified CJS Wrapper at RequireJS documentation](http://r
           a standard AMD module (see step 2 of "standard AMD define").
        3. After dependencies are ready it calls the definition function passing
           the special modules `require`, `exports` and `module` as arguments,
-          than registers module as returned value or as value set as
+          then registers module as returned value or as value set as
           `module.exports` or the `exports` object itself.
     2. If not, execute definition function and register module as returned
        value. (standard AMD without any dependencies)
@@ -125,7 +125,7 @@ define(['require'], function(require){
 ```
 
 Since we are passing a dependency array as first argument of the `define` call
-it will threat the module as a *standard* AMD module, so it **won't** read the
+it will treat the module as a *standard* AMD module, so it **won't** read the
 definition function content to figure out the dependencies before calling it.
 You would get the following error:
 
