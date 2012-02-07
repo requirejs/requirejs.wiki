@@ -35,6 +35,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Loads image files.
  - [json](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads JSON files and parses it.
+ - [mdown](https://github.com/millermedeiros/requirejs-plugins/) by Miller Medeiros
+   - Loads Markdown files and compile into HTML.
 
 ## <a href="#templating" name="templating">Templating</a>
 
