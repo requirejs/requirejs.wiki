@@ -1,5 +1,40 @@
 A community maintained list of instructions on how to use RequireJS with different test frameworks.
 
+## JsTestDriver
+
+Three things are required to test modules loaded with require.js with JsTestDriver.
+
+ * Tests must be wrapped in modules
+ * Modules under test must be loaded prior to tests
+ * Modules must be named
+
+Then in the jsTestDriver config file, simply add:
+
+```yaml
+load:
+ - lib/require.js
+ - src/*.js
+
+test:
+ - tests/*.js
+```
+
+Example test:
+
+```js
+require(["HelloWorld"], function (HelloWorld) {
+	
+	TestCase("HelloWorldTest", {
+		"test should return hello world!": function () {
+			assertEquals("hello world!", HelloWorld());
+		}
+	});
+	
+});
+```
+
+There's a github repository with a running example [here](https://github.com/podefr/reqjs-jstd)
+
 ## QUnit
 
 QUnit has a problem being async loaded. We really need to identify the fix. I think it has to do with testing for DOM ready?
