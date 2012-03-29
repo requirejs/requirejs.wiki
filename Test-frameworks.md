@@ -55,3 +55,37 @@ require(['one', 'two'], function (one, two) {
 ```
 
 Use Qunit.stop() if you need to stop the tests, do some more async work then start them again with QUnit.start().
+
+## Buster JS
+
+Buster currently supports testing async code using the `run` callback. They are also working on a buster-amd extension
+but I prefer using the run callback.
+
+```html
+        <link rel="stylesheet" href="../scripts/spec/buster-test.css"/>
+        <script type="text/javascript" src="../scripts/spec/buster-test.js"></script>
+        <script type="text/javascript" src="../scripts/lib/require.js"></script>
+
+        <script>
+            var assert = buster.assert;
+            buster.testCase("Buster specs", function(run){
+                require.config({baseUrl:"/path/to/js"});
+                require(["mymodule"],function(module) {
+                   
+                    run({
+                       setUp : function() {
+
+                       },
+                       "some test" : function(done) {
+                          module.somethingAsync({herp:"derp"}, function(something) {
+                               assert(something);
+                               done();
+                          }) 
+                        }
+                    });
+                });
+            });
+        </script>
+
+
+```
