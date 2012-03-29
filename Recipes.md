@@ -1,4 +1,3 @@
-## RequireJS Recipes
 A community maintained list of code recipes that use RequireJS or related modular tools.
 
 ---
