@@ -33,7 +33,7 @@ require(["HelloWorld"], function (HelloWorld) {
 });
 ```
 
-There's a github repository with a running example [here](https://github.com/podefr/reqjs-jstd)
+There's a github repository with a working example [here](https://github.com/podefr/reqjs-jstd)
 
 ## QUnit
 
