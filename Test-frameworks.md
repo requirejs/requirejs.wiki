@@ -11,7 +11,7 @@ However, you can get it to work by including it in a script tag before require.j
 <script src="require.js"></script>
 <script>
 QUnit.config.autostart = false;
-require(['one, 'two'], function (one, two) {
+require(['one', 'two'], function (one, two) {
     //one and two loaded some tests.
     //now trigger them.
     QUnit.start();
