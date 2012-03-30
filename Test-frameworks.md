@@ -1,61 +1,5 @@
 A community maintained list of instructions on how to use RequireJS with different test frameworks. Also check out [amd-testing](http://github.com/geddesign/amd-testing) for working examples of testing AMD modules with busterjs, mocha, nodeunit, qunit, and jasmine. 
 
-## JsTestDriver
-
-Three things are required to test modules loaded with require.js with JsTestDriver.
-
- * Tests must be wrapped in modules
- * Modules under test must be loaded prior to tests
- * Modules must be named
-
-Then in the jsTestDriver config file, simply add:
-
-```yaml
-load:
- - lib/require.js
- - src/*.js
-
-test:
- - tests/*.js
-```
-
-Example test:
-
-```js
-require(["HelloWorld"], function (HelloWorld) {
-	
-	TestCase("HelloWorldTest", {
-		"test should return hello world!": function () {
-			assertEquals("hello world!", HelloWorld());
-		}
-	});
-	
-});
-```
-
-There's a github repository with a working example [here](https://github.com/podefr/reqjs-jstd)
-
-## QUnit
-
-QUnit has a problem being async loaded. We really need to identify the fix. I think it has to do with testing for DOM ready?
-
-However, you can get it to work by including it in a script tag before require.js, then turning off autostart, and then manually calling start() once your modules with tests are loaded. Simplified example:
-
-```html
-<script src="qunit.js"></script>
-<script src="require.js"></script>
-<script>
-QUnit.config.autostart = false;
-require(['one', 'two'], function (one, two) {
-    //one and two loaded some tests.
-    //now trigger them.
-    QUnit.start();
-});
-</script>
-```
-
-Use Qunit.stop() if you need to stop the tests, do some more async work then start them again with QUnit.start().
-
 ## Buster JS
 
 Buster currently supports testing async code using the `run` callback. They are also working on a buster-amd extension
@@ -90,7 +34,67 @@ but I prefer using the run callback.
 
 ```
 
-### Jasmine / travis-ci
+## Jasmine / travis-ci
 https://github.com/tkellen/requirejs-library-skeleton
 
 http://manuel.kiessling.net/2012/03/30/true-universal-javascript-modules-with-write-once-run-anywhere-jasmine-specs/
+
+## JsTestDriver
+
+Three things are required to test modules loaded with require.js with JsTestDriver.
+
+ * Tests must be wrapped into modules
+ * Modules under test must be loaded prior to tests
+ * Modules must be named
+
+Then in the jsTestDriver config file, simply add:
+
+```yaml
+load:
+ - lib/require.js
+ - src/*.js
+
+test:
+ - tests/*.js
+```
+
+Example test:
+
+```js
+require(["HelloWorld"], function (HelloWorld) {
+	
+	TestCase("HelloWorldTest", {
+		"test should return hello world!": function () {
+			assertEquals("hello world!", HelloWorld());
+		}
+	});
+	
+});
+```
+
+There's a github repository with a working example [here](https://github.com/podefr/reqjs-jstd)
+
+## JsTestDriver + Jasmine
+
+Based on the previous example, it's also possible to use [Jasmine BDD coupled with JsTestDriver](https://github.com/podefr/jasmine-reqjs-jstd)
+
+## QUnit
+
+QUnit has a problem being async loaded. We really need to identify the fix. I think it has to do with testing for DOM ready?
+
+However, you can get it to work by including it in a script tag before require.js, then turning off autostart, and then manually calling start() once your modules with tests are loaded. Simplified example:
+
+```html
+<script src="qunit.js"></script>
+<script src="require.js"></script>
+<script>
+QUnit.config.autostart = false;
+require(['one', 'two'], function (one, two) {
+    //one and two loaded some tests.
+    //now trigger them.
+    QUnit.start();
+});
+</script>
+```
+
+Use Qunit.stop() if you need to stop the tests, do some more async work then start them again with QUnit.start().
