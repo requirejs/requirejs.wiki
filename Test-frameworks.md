@@ -89,3 +89,6 @@ but I prefer using the run callback.
 
 
 ```
+
+### Jasmine / travis-ci
+https://github.com/tkellen/requirejs-library-skeleton
