@@ -291,7 +291,7 @@ define(function (require, exports, module) {
     var size = module.config().size;
 });
 
-//baz.ja which uses a dependency array,
+//baz.js which uses a dependency array,
 //it asks for the special module ID, 'module':
 //https://github.com/jrburke/requirejs/wiki/Differences-between-the-simplified-CommonJS-wrapper-and-standard-AMD-define#wiki-magic
 define(['module'], function (module) {
