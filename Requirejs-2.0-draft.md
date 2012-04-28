@@ -336,9 +336,9 @@ instead.
 triggering until all modules have loaded. If this ends up being an issue in
 practice, I may provide an adapter script that would plugin into the core loader
 to do this.
-* domReady.withResources and the resourcesReady hook
-* remove 'packagePaths' config. Just use 'packages' config. It does the same thing.
-* catchError.define config removed, now just pass a localized errback handler.
+* domReady.withResources and the resourcesReady hook have been removed.
+* 'packagePaths' config has been removed. Just use 'packages' config. It does the same thing.
+* catchError.define config has been removed, now just pass a localized errback handler.
 
 ## Try it out <a name="try"></a>
 
@@ -361,8 +361,8 @@ That said, if you feel like living on the edge of the future:
 If you are trying out the dev2.0 versions of the files, file bugs with the
 appropriate repository, and prefix the issue name with **dev2.0:**.
 
-* [require.js](https://github.com/jrburke/requirejs/issues)
-* [r.js optimizer](https://github.com/jrburke/r.js/issues)
+* [require.js issues](https://github.com/jrburke/requirejs/issues)
+* [r.js optimizer issues](https://github.com/jrburke/r.js/issues)
 
 ## Summary <a name="summary"></a>
 
