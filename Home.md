@@ -4,3 +4,7 @@
 * [Updating existing libraries](https://github.com/jrburke/requirejs/wiki/Updating-existing-libraries): Notes to consider when upgrading an existing library to AMD modules that can be loaded by RequireJS.
 * [Difference between simplified CommonJS wrapper and "standard" AMD define](https://github.com/jrburke/requirejs/wiki/Differences-between-the-simplified-CommonJS-wrapper-and-standard-AMD-define) - also some basic explanation about RequireJS internals.
 * [RequireJS project page](http://requirejs.org) (external)
+
+-------------
+
+* [[RequireJS 2.0 draft]]: a draft plan for RequireJS 2.0
