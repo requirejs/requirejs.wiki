@@ -22,13 +22,14 @@ starting to agree on higher level APIs, like
 
 These changes are more around the configuration and internal operation of
 requirejs. The hope is that most projects will not see any difference over
-requirejs 1.0.x, and it should just be a drop-in upgrade. However, since some
-configuration options have been removed, and some things about of how
+requirejs 1.0.x, and it should just be a drop-in upgrade. 
+
+However, since some
+configuration options have been removed, and some things about how
 modules are loaded and executed have changed, semantic versioning dictates that
 these changes warrant a 2.0 version.
 
-The hope is that with the changes the loader will not increase in size, but
-hopefully shrink a bit.
+The loader will not increase in size, but hopefully shrink a bit.
 
 ## Primary Changes
 
@@ -54,8 +55,9 @@ the library developer to add AMD support or doing the modifications manually.
 I also thought the [order plugin](http://requirejs.org/docs/api.html#order) would
 fill this gap, but what became apparent with projects that use Backbone, or
 anything with nested dependencies: order is insufficient and actually leads to
-idioms that are bad practice or will not even load. In particular, things go
-bad if order! is used to load a module that does use define, and 'order' starts
+idioms that are bad practice or will not even load. 
+
+It gets bad if order! is used to load a module that calls define(), and 'order' starts
 to be nonsense when there are nested dependencies.
 
 So, I want to **remove support for the order plugin** and I want to follow the
@@ -86,7 +88,7 @@ requirejs.config({
                 //Using a function allows you to call noConflict for libraries
                 //that support it. However, be aware that plugins for those
                 //libraries may still want a global.
-                return new this.Foo().noConflict();
+                return this.Foo.noConflict();
             }
         }
     }
@@ -150,7 +152,7 @@ require(['jquery'], function ($) {
         //that were dependent on jQuery and in the middle of loading
         //will not be loaded yet, they will wait until a valid jQuery
         //does load.
-        requirejs.undef(id);
+        requirejs.undef(failedId);
 
         //Set the path to jQuery to local path
         requirejs.config({
@@ -170,11 +172,11 @@ require(['jquery'], function ($) {
 
 ```
 
-With requirejs.undef(), if you later set up a different config and try to
+With `requirejs.undef()`, if you later set up a different config and try to
 load the same module, the loader will still remember which modules needed
 that dependency and finish loading them when the newly configured module loads.
 
-Note that errbacks only work with callback-style require calls, not define()
+**Note**: errbacks only work with callback-style require calls, not define()
 calls. define() is only for declaring modules.
 
 ### Loader plugin errors <a name="pluginerrors"></a>
@@ -204,7 +206,7 @@ define({
 
 ```
 
-One notable caveat: requirejs.undef() will not be usable for plugin resources.
+**Notable caveat**: `requirejs.undef()` will not be usable for plugin resources.
 Loader plugins may have enough internal state that may make it difficult to
 reset properly.
 
