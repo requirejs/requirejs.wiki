@@ -218,14 +218,17 @@ error and what to do to try in a different way.
 
 Dojo's AMD loader has the concept of a
 ["packageMap" config](http://livedocs.dojotoolkit.org/loader/amd#relocating-module-namespaces)
-which allows you to specify for a given package to treat any dependencies for a
-given name, like 'foo', to actually use 'foo1.2'.
+which allows you to specify, for a given package, what module ID to use in place of another module ID. For example, how to express "when 'bar' asks for module ID 'foo', actually use module ID 'foo1.2'.
 
 This sort of capability is really important for larger projects which may have
 two sets of modules that need to use two different versions of 'foo', but they
-still need to cooperate with each other. Right now this is not possible with the
+still need to cooperate with each other. 
+
+Right now this is not possible with the
 [context-backed multiversion support](http://requirejs.org/docs/api.html#multiversion)
 in requirejs today.
+
+In addition, the [paths config](http://requirejs.org/docs/api.html#config-paths) is only for setting up root paths for module IDs, not for mapping one module ID to another one.
 
 [We have been talking on the amd-implement list](https://groups.google.com/group/amd-implement/browse_thread/thread/fefb782bada7a383)
 about how to make this a more generic configuration option, something that is
