@@ -251,7 +251,7 @@ requirejs.config({
 });
 ```
 
-In this scenario, if the modules are laid out like so on disk it will all work:
+If the modules are laid out on disk like this:
 
 * foo1.0.js
 * foo1.2.js
@@ -284,7 +284,8 @@ requirejs.config({
     }
 });
 
-//bar.js, which uses simplified CJS wrapping
+//bar.js, which uses simplified CJS wrapping:
+//http://requirejs.org/docs/whyamd.html#sugar
 define(function (require, exports, module) {
     //Will be the value 'large'
     var size = module.config().size;
@@ -292,6 +293,7 @@ define(function (require, exports, module) {
 
 //baz.ja which uses a dependency array,
 //it asks for the special module ID, 'module':
+//https://github.com/jrburke/requirejs/wiki/Differences-between-the-simplified-CommonJS-wrapper-and-standard-AMD-define#wiki-magic
 define(['module'], function (module) {
     //Will be the value 'blue'
     var color = module.config().color;
@@ -307,7 +309,7 @@ match the behavior of non-modular JavaScript.
 However, [it has been pointed out](https://github.com/jrburke/requirejs/issues/183)
 that this execution order is not desirable with modules since it does not allow
 for some modules to activate until later. This is useful for delaying the cost
-of some JS execution until needed, and it better matches the behavior seen when
+of some JS execution until needed, and it better matches the behavior when
 modules are not all combined into one file.
 
 ### Better parser for optimizer <a name="parser"></a>
