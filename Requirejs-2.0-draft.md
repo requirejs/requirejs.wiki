@@ -2,9 +2,9 @@
 
 This is a draft plan for RequireJS 2.0. **Subject to change**, particularly
 the naming of things, but this is a solid first pass, and there is an
-experimental implementation that can be tried out.
+[experimental implementation](#try) that can be tried out.
 
-If you want to give feedback leave a comment in the
+If you want to give feedback on the general direction or this draft, leave a comment in the
 [RequireJS 2.0 draft issue](https://github.com/jrburke/requirejs/issues/255).
 
 ## Why
@@ -319,7 +319,7 @@ Previously
 but I did not finish it out. I am open to other suggestions. I have not made
 any progress on this yet in the dev2.0 branches.
 
-## Removed Items
+## Removed Items <a name="removed"></a>
 
 The things that have been removed from the dev2.0 branch:
 
@@ -333,7 +333,7 @@ to do this.
 * remove 'packagePaths' config. Just use 'packages' config. It does the same thing.
 * catchError.define config removed, now just pass a localized errback handler.
 
-## Try it out
+## Try it out <a name="try"></a>
 
 I have almost all of the above working now in a **dev2.0** branch for requirejs
 and the r.js optimizer. All the existing unit tests pass, except for some of
@@ -349,7 +349,7 @@ That said, if you feel like living on the edge of the future:
 * [require.js](https://raw.github.com/jrburke/requirejs/dev2.0/require.js)
 * [r.js optimizer](https://raw.github.com/jrburke/r.js/dev2.0/dist/r.js)
 
-## Report issues
+## Report issues <a name="report"></a>
 
 If you are trying out the dev2.0 versions of the files, file bugs with the
 appropriate repository, and prefix the issue name with **dev2.0:**.
@@ -357,7 +357,7 @@ appropriate repository, and prefix the issue name with **dev2.0:**.
 * [require.js](https://github.com/jrburke/requirejs/issues)
 * [r.js optimizer](https://github.com/jrburke/r.js/issues)
 
-## Summary
+## Summary <a name="summary"></a>
 
 Your [feedback](https://github.com/jrburke/requirejs/issues/255) is welcome. Should I cut more out of the loader? Something
 else missing?
