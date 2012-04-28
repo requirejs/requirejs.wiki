@@ -104,7 +104,7 @@ requirejs.config({
     legacy: {
         'jquery.colorize': ['jquery'],
         'jquery.scroll': ['jquery'],
-        'backbone.layoutmanager': ['backone']
+        'backbone.layoutmanager': ['backbone']
     }
 });
 ```
