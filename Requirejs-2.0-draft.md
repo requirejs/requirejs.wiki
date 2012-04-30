@@ -332,6 +332,7 @@ The things that have been removed from the dev2.0 branch:
 
 * The order plugin is gone. Use the natively supported [legacy](#legacy) config
 instead.
+* The [priority config](http://requirejs.org/docs/api.html#config-priority) will be removed. It was usually just used as a workaround for avoiding the order plugin, but the legacy config should help with that. It also made it difficult to follow normal best practices for data-main app construction.
 * No more special hooks into jQuery to prevent its DOM ready callbacks from
 triggering until all modules have loaded. If this ends up being an issue in
 practice, I may provide an adapter script that would plugin into the core loader
