@@ -100,3 +100,19 @@ require(['one', 'two'], function (one, two) {
 ```
 
 Use Qunit.stop() if you need to stop the tests, do some more async work then start them again with QUnit.start().
+
+## [testr.js](https://www.github.com/mattfysh/testr.js)
+
+Unit testing require.js modules, with both stubbed and script-loaded dependencies. Compatible with all test frameworks - Jasmine, QUnit, JsTestDriver, Buster JS, etc.
+
+Modules requested via the testr method will be freshly initialised, as will all actual dependencies in use.
+
+```javascript
+var myModule = testr('testModuleName', stubs);
+```
+
+**testModuleName**: the requirejs path name of the module to be unit tested.
+
+**stubs**: an object of stubs to use in place of dependencies. Each key is the requirejs path name of the module to be stubbed; each value is the module object to use as the stub.
+
+Visit https://www.github.com/mattfysh/testr.js for real examples.
