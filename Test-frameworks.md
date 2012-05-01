@@ -117,6 +117,6 @@ var myModule = testr('testModuleName', stubs);
 
 Visit https://www.github.com/mattfysh/testr.js for real examples.
 
-## bunit.js
+## [bunit.js](https://github.com/bebraw/bunit.js)
 
-See [bunit.js](https://github.com/bebraw/bunit.js). It just works.
+It just works.
