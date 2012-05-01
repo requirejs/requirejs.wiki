@@ -116,3 +116,7 @@ var myModule = testr('testModuleName', stubs);
 **stubs**: an object of stubs to use in place of dependencies. Each key is the requirejs path name of the module to be stubbed; each value is the module object to use as the stub.
 
 Visit https://www.github.com/mattfysh/testr.js for real examples.
+
+## bunit.js
+
+See [bunit.js](https://github.com/bebraw/bunit.js). It just works.
