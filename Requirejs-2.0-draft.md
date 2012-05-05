@@ -35,7 +35,7 @@ The loader will not increase in size, but hopefully shrink a bit.
 
 These are the primary changes:
 
-* [legacy config](#legacy)
+* [shim config](#shim)
 * [require errbacks](#errbacks)
 * [Loader plugin errors](#pluginerrors)
 * [map config](#mapconfig)
@@ -43,7 +43,7 @@ These are the primary changes:
 * [Delayed module evaluation](#delayed)
 * [Better parser for optimizer](#parser)
 
-### legacy config <a name="legacy"></a>
+### shim config <a name="shim"></a>
 
 The [use](https://github.com/tbranyen/use.js/) and
 [wrap](https://github.com/geddesign/wrapjs) plugins have shown that developers
@@ -66,11 +66,11 @@ lead of [Tim Branyen](https://github.com/tbranyen) and
 respectively, and integrate that kind of dependency tree specification directly
 in requirejs.
 
-This will be done by a new **legacy** configuration. Example:
+This will be done by a new **shim** configuration. Example:
 
 ```javascript
 requirejs.config({
-    legacy: {
+    shim: {
         'backbone': {
             //These script dependencies should be loaded before loading
             //backbone.js
@@ -97,11 +97,11 @@ requirejs.config({
 ```
 
 For "modules" that are just jQuery or Backbone plugins that do not need to export
-any module value, the legacy config can just be an array of dependencies:
+any module value, the shim config can just be an array of dependencies:
 
 ```javascript
 requirejs.config({
-    legacy: {
+    shim: {
         'jquery.colorize': ['jquery'],
         'jquery.scroll': ['jquery'],
         'backbone.layoutmanager': ['backbone']
@@ -330,9 +330,9 @@ any progress on this yet in the dev2.0 branches.
 
 The things that have been removed from the dev2.0 branch:
 
-* The order plugin is gone. Use the natively supported [legacy](#legacy) config
+* The order plugin is gone. Use the natively supported [shim](#shim) config
 instead.
-* The [priority config](http://requirejs.org/docs/api.html#config-priority) will be removed. It was usually just used as a workaround for avoiding the order plugin, but the legacy config should help with that. It also made it difficult to follow normal best practices for data-main app construction.
+* The [priority config](http://requirejs.org/docs/api.html#config-priority) will be removed. It was usually just used as a workaround for avoiding the order plugin, but the shim config should help with that. It also made it difficult to follow normal best practices for data-main app construction.
 * No more special hooks into jQuery to prevent its DOM ready callbacks from
 triggering until all modules have loaded. If this ends up being an issue in
 practice, I may provide an adapter script that would plugin into the core loader
@@ -369,3 +369,9 @@ appropriate repository, and prefix the issue name with **dev2.0:**.
 
 Your [feedback](https://github.com/jrburke/requirejs/issues/255) is welcome. Should I cut more out of the loader? Something
 else missing?
+
+## Doc Changes
+
+### May 4, 2012
+
+* Rename "legacy" to "shim". Better name suggested by @rpflorence, community feels it fits better, and matches the wikipedia definition.
