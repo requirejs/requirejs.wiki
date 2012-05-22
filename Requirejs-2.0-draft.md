@@ -280,7 +280,7 @@ requirejs.config({
 });
 ```
 
-Which means that for any module except "some/oldmodule", when "foo" is wanted, use "foo1.2" instead. For "some/oldmodule" only, use "foo1.0" when it asks for "foo".
+Means that for any module except "some/oldmodule", when "foo" is wanted, use "foo1.2" instead. For "some/oldmodule" only, use "foo1.0" when it asks for "foo".
 
 ### module config <a name="moduleconfig"></a>
 
