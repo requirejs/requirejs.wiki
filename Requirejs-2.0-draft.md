@@ -265,6 +265,23 @@ and when 'some/oldmodule' does `require('foo')` it will get the foo1.0.js file.
 This feature only works well for scripts that are real AMD modules that call
 define() and register as anonymous modules.
 
+There is also support for a "*" map value which means "for all modules loaded, use this map config". If there is a more specific map config, that one will take precedence over the star config. Example:
+
+```javascript
+requirejs.config({
+    map: {
+        '*': {
+            'foo': 'foo1.2'
+        },
+        'some/oldmodule': {
+            'foo': 'foo1.0'
+        }
+    }
+});
+```
+
+Which means that for any module except "some/oldmodule", when "foo" is wanted, use "foo1.2" instead. For "some/oldmodule" only, use "foo1.0" when it asks for "foo".
+
 ### module config <a name="moduleconfig"></a>
 
 In the
@@ -371,6 +388,10 @@ Your [feedback](https://github.com/jrburke/requirejs/issues/255) is welcome. Sho
 else missing?
 
 ## Doc Changes
+
+### May 22, 2012
+
+* Added map star config.
 
 ### May 4, 2012
 
