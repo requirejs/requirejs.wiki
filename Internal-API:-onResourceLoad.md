@@ -34,7 +34,7 @@ Object. This is information about the module ID for the module that just came in
 * **parentMap**: Object. The map object used to resolve a relative ID for this module. Can be null, but if it exists it has the same structure as this map object.
 * **url**: String. The URL used to retrieve the resource. It may be a relative path.
 * **originalName**: String. The original name of the module as it was loaded. For the module ID of a newly created module, this is likely the same as `fullName`.
-* **fullName**: String. This is `prefix!name` if there is a `prefix` value, otherwise just `name`.
+* **fullName**: String. This is `prefix!name` if there is a `prefix` value, otherwise just `name`. **In RequireJS 2.0** this property is called **id**.
 
 #### depArray
 
@@ -51,6 +51,15 @@ requirejs.config({
 ```
 
 That should be it. Your implementation of `onResourceLoad` should be triggered for each module that is loaded and executed.
+
+**In RequireJS 2.0** there is no priority config anymore. Just manually load it in your main file before loading the other modules:
+
+```javascript
+require(['onResourceLoad'], function () {
+    //Do normal main loading now.
+    require([], function () {});
+});
+```
 
 ## Notify me of changes <a name="notify"></name>
 
