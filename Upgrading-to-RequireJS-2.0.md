@@ -111,6 +111,17 @@ requirejs.config({
 
 For "modules" that are just jQuery or Backbone plugins that do not need to export
 any module value, the shim config can just be an array of dependencies:
+```javascript
+requirejs.config({
+    shim: {
+        'jquery.colorize': ['jquery'],
+        'jquery.scroll': ['jquery'],
+        'backbone.layoutmanager': ['backbone']
+    }
+});
+```
+
+Note however if you want to get 404 load detection in IE so that you can  use paths fallbacks or errbacks, then a string exports value should be given so the loader can check if the scripts actually loaded:
 
 ```javascript
 requirejs.config({
@@ -127,18 +138,6 @@ requirejs.config({
             deps: ['backbone']
             exports: 'Backbone.LayoutManager'
         }
-    }
-});
-```
-
-Note however if you want to get 404 load detection in IE so that you can  use paths fallbacks or errbacks, then a string exports value should be given so the loader can check if the scripts actually loaded:
-
-```javascript
-requirejs.config({
-    shim: {
-        'jquery.colorize': ['jquery'],
-        'jquery.scroll': ['jquery'],
-        'backbone.layoutmanager': ['backbone']
     }
 });
 ```
