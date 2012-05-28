@@ -38,6 +38,24 @@ These are the primary changes:
 * [Delayed module evaluation](#delayed)
 * [Better parser for optimizer](#parser)
 
+### Delayed module evaluation <a name="delayed"></a>
+
+In RequireJS 1.0, any built file with a bunch of define() calls in them will have all
+the modules executed once a top-level require call is hit. This was done to
+match the behavior of non-modular JavaScript.
+
+However, [it was pointed out](https://github.com/jrburke/requirejs/issues/183)
+that this execution order is not desirable with modules since it does not allow
+for some modules to activate until later. That is useful for delaying the cost
+of some JS execution until needed, and it better matches the behavior when
+modules are not all combined into one file.
+
+So RequireJS 2.0 will not execute the module's factory function (the function passed to define()), until there has been a require([]) call that has asked for it, or something that depends on it. The use of data-main on the require.js script tag counts as a require([]) call, so most best-practices use of require.js should not notice a difference.
+
+However, if you are using the [almond](https://github.com/jrburke/almond) AMD shim to remove the dependency on require.js, almond does not know about data-main, and you may need to configure a require([]) call to your top-level, main script as part of the build. You can do this by specifying **insertRequire** in your build configuration, which will insert a require([]) call at the end of the built file.
+
+If you are using almond, you should also upgrade to 0.1 since it also delays module evaluation in the same way that RequireJS 2.0 does and it supports the new config options like the [module config](#moduleconfig).
+
 ### shim config <a name="shim"></a>
 
 The [use](https://github.com/tbranyen/use.js/) and
@@ -372,35 +390,9 @@ All of the plugins now expect configuration to be passed to them via the [module
 
 Specific changes over the 1.x versions of the plugins:
 
-#### text plugin
+**text plugin**: It will now fire error handlers for 4xx or 5xx HTTP status codes.
 
-* It will now fire error handlers for 4xx or 5xx HTTP status codes.
-
-#### domReady plugin
-
-* It no longer supports domReady.withResources() since the resourcesReady capability has been removed from the RequireJS 2.0 code.
-
-### Delayed module evaluation <a name="delayed"></a>
-
-In RequireJS 1.0, any built file with a bunch of define() calls in them will have all
-the modules executed once a top-level require call is hit. This was done to
-match the behavior of non-modular JavaScript.
-
-However, [it was pointed out](https://github.com/jrburke/requirejs/issues/183)
-that this execution order is not desirable with modules since it does not allow
-for some modules to activate until later. That is useful for delaying the cost
-of some JS execution until needed, and it better matches the behavior when
-modules are not all combined into one file.
-
-So RequireJS 2.0 will not execute the module's factory function (the function passed to define()), until there has been a require() call that has asked for it. The use of data-main on the require.js script tag counts as a require() call, so most best-practices use of require.js should not notice a difference.
-
-However, if you are using the [almond]() AMD shim to remove the dependency on require.js, almond does not know about data-main, and you may need to configure a require() call to your top-level, main script as part of the build. You can do this by specifying this in your build configuration:
-
-xxxx
-
-TODO
-
-This will xx
+**domReady plugin**: It no longer supports domReady.withResources() since the resourcesReady capability has been removed from the RequireJS 2.0 code.
 
 ## Removed Items <a name="removed"></a>
 
