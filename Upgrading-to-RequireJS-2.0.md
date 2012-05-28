@@ -158,7 +158,7 @@ RequireJS 2.0 supports this feature now. In addition,
 [dojo AMD loader](http://livedocs.dojotoolkit.org/loader/amd), has had a way to
 "undefine" a module, and RequireJS 2.0 has a way to do that now too.
 
-Errbacks with undef will allow you to detect if a module fails to load, undefine
+Errbacks, when used with requirejs.undef(), will allow you to detect if a module fails to load, undefine
 that module, reset the config to a another location, then try again.
 
 A common use case for this is to use a CDN-hosted version of a library, but if
@@ -167,6 +167,7 @@ that fails, switch to loading the file locally:
 ```javascript
 
 requirejs.config({
+    enforceDefine: true,
     paths: {
         jquery: 'http://ajax.googleapis.com/ajax/libs/jquery/1.4.4/jquery.min'
     }
