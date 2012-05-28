@@ -1,4 +1,3 @@
-Table of Contents:
 
 * [Why](#why)
 * [Primary Changes](#changes)
