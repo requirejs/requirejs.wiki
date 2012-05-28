@@ -1,10 +1,20 @@
-**DRAFT, INCOMPLETE**
-
 Table of Contents:
 
-* TODO
+* [Why](#why)
+* [Primary Changes](#changes)
+    * [Delayed module evaluation](#delayed)
+    * [shim config](#shim)
+    * [require errbacks](#errbacks)
+    * [Catching load failures in IE](#ieloadfail)
+    * [paths fallbacks](#pathsfallbacks)
+    * [Loader plugin errors](#pluginerrors)
+    * [map config](#mapconfig)
+    * [module config](#moduleconfig)
+    * [Loader plugin changes](#pluginchanges)
+* [Removed Items](#removed)
+* [Report issues](#report)
 
-## Why
+## Why <a name="why"></a>
 
 There has been a good deal real world usage of requirejs, and there were some
 features around configuration that have come up that would be nice to add.
@@ -26,17 +36,19 @@ configuration options have been removed, and some things about how
 modules are loaded and executed were changed, semantic versioning dictates that
 these changes warrant a 2.0 version.
 
-## Primary Changes
+## Primary Changes <a name="changes"></a>
 
 These are the primary changes:
 
+* [Delayed module evaluation](#delayed)
 * [shim config](#shim)
 * [require errbacks](#errbacks)
+* [Catching load failures in IE](#ieloadfail)
+* [paths fallbacks](#pathsfallbacks)
 * [Loader plugin errors](#pluginerrors)
 * [map config](#mapconfig)
 * [module config](#moduleconfig)
-* [Delayed module evaluation](#delayed)
-* [Better parser for optimizer](#parser)
+* [Loader plugin changes](#pluginchanges)
 
 ### Delayed module evaluation <a name="delayed"></a>
 
