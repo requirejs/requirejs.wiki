@@ -360,6 +360,26 @@ define(['module'], function (module) {
 });
 ```
 
+### Loader plugin changes <a name="pluginchanges"></a>
+
+For 1.0, RequireJS had a few loader plugins in its repo and sometimes they would get an update with a 1.0.x release. However this was confusing and it made it harder for those plugins to live on their own. They are now broken out into their own repos as of the RequireJS 2.0 release:
+
+* [requirejs/text](https://github.com/requirejs/text)
+* [requirejs/domReady](https://github.com/requirejs/domReady)
+* [requirejs/i18n](https://github.com/requirejs/i18n)
+
+All of the plugins now expect configuration to be passed to them via the [module config](#moduleconfig) instead of properties on the root of the config object. In particular, the i18n plugin now expects **locale** to be passed this way.
+
+Specific changes over the 1.x versions of the plugins:
+
+#### text plugin
+
+* It will now fire error handlers for 4xx or 5xx HTTP status codes.
+
+#### domReady plugin
+
+* It no longer supports domReady.withResources() since the resourcesReady capability has been removed from the RequireJS 2.0 code.
+
 ### Delayed module evaluation <a name="delayed"></a>
 
 In RequireJS 1.0, any built file with a bunch of define() calls in them will have all
