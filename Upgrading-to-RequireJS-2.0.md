@@ -241,6 +241,10 @@ However, if you are in a project that you know uses define() to declare all of i
 
 So if you want to support Internet Explorer, catch load errors, and have modular code either through direct define() calls or shim config, always set **enforceDefine** to be true. See the next section for an example.
 
+**SPECIAL NOTE**: If you do set enforceDefine: true, and you use data-main="" to load your main JS module, then that main JS module **must call define()** instead of require() to load the code it needs. The main JS module can still call require/requirejs to set config values, but for loading modules it should use define().
+
+If you then also use [almond](https://github.com/jrburke/almond) to build your code without require.js, be sure to use the [insertRequire](https://github.com/jrburke/r.js/blob/master/build/example.build.js#L289) build setting to insert a require call for the main module -- that serves the same purpose of the initial require() call that data-main does.
+
 ### paths fallbacks <a name="pathsfallbacks"></a>
 
 The above pattern for detecting a load failure, undef()ing a module, modifying paths and reloading is a common enough request that there is also a shorthand for it in RequireJS 2.0. Now the paths config allows array values:
