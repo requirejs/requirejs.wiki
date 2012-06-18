@@ -46,6 +46,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For (Sproutcore) Handlebars Templates
  - [micro-templates](https://github.com/ZeeAgency/requirejs-tpl) by Julien Cabanès
    - Uses [underscorejs](http://documentcloud.github.com/underscore/#template) micro-templates implementation.
+ - [hogan](https://github.com/millermedeiros/requirejs-hogan-plugin) by Miller Medeiros
+   - For mustache templates, compiles templates during build.
 
 
 ## <a href="#unit_test" name="unit_test">Unit test</a>
