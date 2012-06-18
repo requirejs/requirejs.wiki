@@ -20,10 +20,12 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Waits for the DOM to be ready for modifications. Includes domReady.withResources(), which is RequireJS-specific. However the basic domReady plugin should be usable in other AMD loaders.
  - [i18n](http://requirejs.org/docs/api.html#i18n) by James Burke
    - Localization plugin. Loads dependencies based on the locale.
- - [order](http://requirejs.org/docs/api.html#order) by James Burke
-   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. Only works with RequireJS, not other AMD loaders.
  - [text](http://requirejs.org/docs/api.html#text) by James Burke
    - Loads dependencies as plain text files.
+ - [step](https://github.com/requirejs/step) by James Burke
+   - Loads scripts in steps. Only works with AMD loaders that support [module config](http://requirejs.org/docs/api.html#config-moduleconfig), like RequireJS 2.0. Prefer the RequireJS 2.0 [shim config](http://requirejs.org/docs/api.html#config-shim) over this when possible. 
+ - [order](http://requirejs.org/docs/api.html#order) by James Burke
+   - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. Only works with RequireJS, not other AMD loaders. **Only works in RequireJS 1.0, not in RequireJS 2.0**. Use [shim config](http://requirejs.org/docs/api.html#config-shim) or the step plugin instead.
 
 ## <a href="#file_type" name="file_type">File type</a>
 
