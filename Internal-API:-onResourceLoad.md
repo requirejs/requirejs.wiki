@@ -38,7 +38,7 @@ Object. This is information about the module ID for the module that just came in
 
 #### depArray
 
-Array. An array of dependencies that were specified for the module. Each item of the array is a string that is the normalized name (the absolute module ID, not a relative ID) of the dependency.
+Array. An array of dependencies that were specified for the module. Each item of the array is a string that is the normalized name (the absolute module ID, not a relative ID) of the dependency. **In RequireJS 2.0** each item of the array is a map object.
 
 ### Load after require.js
 
