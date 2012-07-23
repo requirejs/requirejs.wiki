@@ -142,7 +142,7 @@ requirejs.config({
         },
         'jquery.scroll': {
             deps: ['jquery'],
-            exports: 'jQuery.fn.colorize'
+            exports: 'jQuery.fn.scroll'
         },
         'backbone.layoutmanager': {
             deps: ['backbone']
