@@ -84,3 +84,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Conditional script loading and optimizer build variation.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
+ - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
+  - Wrap for requirejs.config(). Extended work with config.
+
