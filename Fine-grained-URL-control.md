@@ -9,7 +9,7 @@ You can override requirejs.load() to do this work. Save off a reference to the o
   var load = requirejs.load;
   requirejs.load = function (context, moduleId, url) {
     //modify url here, then call original load
-    return laod(context, moduleId, url);
+    return load(context, moduleId, url);
   };
 
   //Now load code.
