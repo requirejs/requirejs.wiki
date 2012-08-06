@@ -1,4 +1,4 @@
-Sometimes you may want to control the URLs used to fetch modules in a way that cannot be done using the normal baseUrl, paths, map and/or urlArgs config.
+Sometimes you may want to control the URLs used to fetch modules in a way that cannot be done using the normal [baseUrl, paths, map and/or urlArgs config](http://requirejs.org/docs/api.html#config).
 
 You can override requirejs.load() to do this work. Save off a reference to the original requirejs.load implementation, and then modify the URL as you want before delegating to the original implementation:
 
