@@ -274,6 +274,8 @@ require(['jquery'], function ($) {
 
 This above code will try the CDN location, but if that fails, fall back to the local lib/jquery.js location.
 
+**Note**: paths fallbacks only work for exact module ID matches. This is different from normal paths config which can apply to any part of a module ID prefix segment. Fallbacks are targeted more for unusual error recovery, not a generic path search path solution, since those are inefficient in the browser.
+
 ### Loader plugin errors <a name="pluginerrors"></a>
 
 Now that there are call-specific errbacks, John Hann said that people in
