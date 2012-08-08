@@ -18,4 +18,6 @@ You can override requirejs.load() to do this work. Save off a reference to the o
 </script>
 ```
 
-**NOTE**: requirejs.load() is a semi-private API meaning it can change at any time. Traditionally it has been fairly stable, but by modifying it, you are taking on the responsibility of updating your modification in later requirejs releases. There are no guarantees it will stay the same in the future.
+**NOTE 1**: Loader plugin resources **do not** go through requirejs.load(), so this approach will not work if you want to catch those resources and associated URLs.
+
+**NOTE 2**: requirejs.load() is a semi-private API meaning it can change at any time. Traditionally it has been fairly stable, but by modifying it, you are taking on the responsibility of updating your modification in later requirejs releases. There are no guarantees it will stay the same in the future.
