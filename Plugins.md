@@ -52,7 +52,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Uses [underscorejs](http://documentcloud.github.com/underscore/#template) micro-templates implementation.
  - [mustache / hogan](https://github.com/millermedeiros/requirejs-hogan-plugin) by Miller Medeiros
    - For mustache templates, compiles templates during build.
-
+ - [speck] (https://github.com/wshaver/speck) by Will Shaver
+   - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
 
 ## <a href="#unit_test" name="unit_test">Unit test</a>
 
@@ -86,4 +87,3 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
  - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
   - Wrap for requirejs.config(). Extended work with config.
-
