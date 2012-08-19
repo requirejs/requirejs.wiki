@@ -43,21 +43,33 @@ http://manuel.kiessling.net/2012/03/30/true-universal-javascript-modules-with-wr
 
 ## JsTestDriver
 
-Three things are required to test modules loaded with require.js with JsTestDriver.
+Two things are required to test AMD modules using require.js with JsTestDriver.
 
- * Tests must be wrapped into modules
- * Modules under test must be loaded prior to tests
- * Modules must be named
+* JsTestDriver needs to be configured to serve the modules under test
+* RequireJS needs to be configured to use `/test/` as baseUrl
 
-Then in the jsTestDriver config file, simply add:
+Sample jsTestDriver.conf file:
 
 ```yaml
+server: http://localhost:9876
+
 load:
- - lib/require.js
- - src/*.js
+  - src/lib/require.js
+  - test/lib/require_config.js
 
 test:
- - tests/*.js
+  - test/*.js
+
+serve:
+  - src/*.js
+```
+
+test/lib/require_config.js:
+
+```js
+require.config({
+  baseUrl: '/test/src'
+});
 ```
 
 Example test:
@@ -74,11 +86,13 @@ require(["HelloWorld"], function (HelloWorld) {
 });
 ```
 
-There's a github repository with a working example [here](https://github.com/podefr/reqjs-jstd)
+There's a github repository with a working example [here](https://github.com/Grandrath/jstestdriver-requirejs)
 
 ## JsTestDriver + Jasmine
 
-Based on the previous example, it's also possible to use [Jasmine BDD coupled with JsTestDriver](https://github.com/podefr/jasmine-reqjs-jstd)
+Based on the previous example, it's also possible to use [Jasmine BDD coupled with JsTestDriver](https://github.com/Grandrath/jstestdriver-jasmine-requirejs)
+
+There is an [alternative repository](https://github.com/podefr/jasmine-reqjs-jstd) which uses named modules which makes it possible to run the Jasmine tests in an HTML page as well as with JsTestDriver.
 
 ## QUnit
 
