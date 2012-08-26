@@ -37,20 +37,17 @@ Normally you **should not** register a named module, but instead register as an 
 
 This allows users of your code to rename your library to a name suitable for their project layout. It also allows them to map your module to a dependency name that is used by other libraries. For instance, Zepto.js can be mapped to fulfill the module duty for the 'jquery' module ID.
 
-There are some notable exceptions that do register as named modules:
+There are is a notable exception that does register as a named module: jQuery.
 
-* jQuery
-* underscore
+It does so because it is commonly used as a dependency by other libraries, and so it is common for other code to use 'jquery' as the agreed-upon name for these dependencies. This allows those other dependencies to share the same module instance.
 
-They do so because they are commonly used as dependencies by other libraries, and so it is common for other code to use 'jquery' and 'underscore' as the agreed-upon name for these dependencies. This allows those other dependencies to share the same module instance.
+jQuery is also the defacto implementation of the module interface implied by that name.
 
-jQuery and underscore are also the defacto implementations of the module interface implied by those names.
+In addition, it is common for it to be used by other third party javascript libraries. Those third party libraries may be loaded outside of an AMD script loader that is used on the page to load the rest of the page logic.
 
-In addition, it is common for them to be used by other third party javascript libraries. Those third party libraries may be loaded outside of an AMD script loader that is used on the page to load the rest of the page logic.
+If jQuery is not loaded by an AMD script loader and there is an anonymous define call, that could lead to an error in loading, since the anonymous define call cannot be tied to a name that the loader was expecting.
 
-If those libraries are not loaded by an AMD script loader and there is an anonymous define call, that could lead to an error in loading, since the anonymous define call cannot be tied to a name that the loader was expecting.
-
-So, to ease into AMD loading on the web, base libraries like jQuery and underscore register as named modules, particularly since they will likely be referred to by those IDs. As AMD loading becomes even more common on the web, at some point those libraries may switch to an anonymous module call.
+So, to ease into AMD loading on the web, jQuery registers as a named module, particularly since it will likely be referred to by that ID. As AMD loading becomes even more common on the web, and AMD loaders can reliably discard anonymous define()'d modules they did not load, at some point it may switch to an anonymous module call.
 
 For your code, please always start with an anonymous define() call, and then if there is a problem in practice, a named call can be considered. However, most code should be just fine with an anonymous call.
 
