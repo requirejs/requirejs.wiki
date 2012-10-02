@@ -39,8 +39,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Loads JSON files and parses it. Converts it into JS during optimization.
  - [mdown](https://github.com/millermedeiros/requirejs-plugins/) by Miller Medeiros
    - Loads Markdown files and compiles into HTML, will also work during optimization.
- - [require-css](https://github.com/guybedford/css) by Guy Bedford
-   - Simple CSS stylesheet loading with build optimization.
+ - [require-css](https://github.com/guybedford/require-css) by Guy Bedford
+   - Fully compatible CSS requiring and build optimization.
 
 ## <a href="#templating" name="templating">Templating</a>
 
