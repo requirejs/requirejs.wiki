@@ -1,3 +1,4 @@
+* **[[Upgrading to RequireJS 2.1]]**: A guide to the differences between RequireJS 2.1 and 2.0.
 * **[[Upgrading to RequireJS 2.0]]**: A guide to the differences between RequireJS 2.0 and 1.0. Related, the original [[RequireJS 2.0 draft]] plan.
 
 -------------
