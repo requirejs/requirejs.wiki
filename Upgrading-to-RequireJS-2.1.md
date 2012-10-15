@@ -93,6 +93,15 @@ console.log(f);
 This is most important if you are running unit tests in Node that assumed the synchronous 2.0 behavior above. You now need to adjust your code. If you are using Mocha, see
 [this requirejs list thread](http://groups.google.com/group/requirejs/browse_thread/thread/4d9cdd1100afa2e2).
 
+In 2.1.1+, you can ask requirejs to synchronously load code in Node, but that must be done via `requirejs('stringValue')` calls:
+
+```javascript
+var requirejs = require('requirejs');
+var foo = requirejs('foo');
+//This will print a value for foo.
+console.log(foo);
+```
+
 ## Other Changes <a name="other"></a>
 
 * Cycle breaking is greatly simplified and works better than before. If you were seeing weird "undefined" errors sometimes when the text plugin was used, that should be fixed now.
