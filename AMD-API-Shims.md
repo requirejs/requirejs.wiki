@@ -2,6 +2,7 @@ These are some AMD API providers that can be used after a build is done and no d
 
 * [almond](https://github.com/jrburke/almond): Tracks RequireJS features, but cuts out dynamic loading. See README for full list of restrictions.
 * <https://gist.github.com/3861744> AMD in 11 lines of code. No script loading. It offers a valid subset of AMD features for browsers (so you can switch to a loader at any time). Intended for distributing browser builds of your library to folks that don't use a script loader.
+* [Vaccine](http://www.vaccinejs.com): Configureable AMD (and CommonJS) shims for libraries. Takes your library's specific needs into account to keep the size as small as possible.
 
 ---------
 
