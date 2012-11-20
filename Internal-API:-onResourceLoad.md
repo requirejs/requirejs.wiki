@@ -68,3 +68,4 @@ Add your name in this section if you want to be notified to changes in this API.
 Taka Kojima (taka.kojima@ff0000.com)
 Ryan Leach (rleach@constantcontact.com)
 Rob Eisenberg (rob@bluespire.com)
+Guy Bedford (guybedford@gmail.com)
