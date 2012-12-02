@@ -89,3 +89,5 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
  - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
   - Wrap for requirejs.config(). Extended work with config.
+ - [shim](https://github.com/brettz9/shim/) by Brett Zamir
+  - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
