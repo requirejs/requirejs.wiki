@@ -154,3 +154,21 @@ Visit https://www.github.com/mattfysh/testr.js for real examples.
 ## [bunit.js](https://github.com/bebraw/bunit.js)
 
 It just works.
+
+## [Squire.js](https://github.com/iammerrick/Squire.js)
+
+Squire.js is a tool that allows you to mock your AMD modules dependencies for easier and more effective testing.
+
+### Features
+
+- Mock with anything! Sinon, other files, object literals, we don't care.
+- API you are used to, we are very close to the Require.js API. Only we add some dependency injection features.
+- Built on top of Require.js *not* around it.
+- Support for mocking multiple versions of a particular mock in a single file.
+- A magic dependency called mocks that provides a handle to loaded dependencies. Useful for stubbing with sinon.
+- Support for non-default Require.js contexts.
+- Used for testing real applications everyday.
+
+### The Squire
+
+![Squire.js - The Squire](http://f.cl.ly/items/2e3f3x3b0K132R3c2t06/squire.png)
