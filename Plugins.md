@@ -91,3 +91,5 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Wrap for requirejs.config(). Extended work with config.
  - [shim](https://github.com/brettz9/shim/) by Brett Zamir
   - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
+ - [priv](https://github.com/brettz9/asyouwish/tree/master/requirejsPrivPlugin) by Brett Zamir
+  - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
