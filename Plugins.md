@@ -52,6 +52,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For (Sproutcore) Handlebars Templates
  - [micro-templates](https://github.com/ZeeAgency/requirejs-tpl) by Julien Cabanès
    - Uses [underscorejs](http://documentcloud.github.com/underscore/#template) micro-templates implementation.
+ - [micro-templates](https://github.com/eeroan/requirejs-tpl) Updated fork by Eero Anttila. This version works with latest r.js and with both Node and Rhino. The implementation is based on latest text plugin and latest _.template
  - [mustache / hogan](https://github.com/millermedeiros/requirejs-hogan-plugin) by Miller Medeiros
    - For mustache templates, compiles templates during build.
  - [speck] (https://github.com/wshaver/speck) by Will Shaver
