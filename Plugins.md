@@ -86,6 +86,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Load different implementations of same functionality by providing an implementation map or feature tests
  - [require-is](https://github.com/guybedford/require-is) by Guy Bedford
   - Conditional script loading and optimizer build variation. Also useful as a base for writing feature-detected polyfills such as [selector](https://github.com/guybedford/selector) and [json](https://github.com/guybedford/json).
+ - [require-inline](https://github.com/guybedford/require-inline) by Guy Bedford
+  - Allows for synchronous inline script requires, useful for instant progressive enhancement of HTML while the HTML page is still streaming.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
  - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
