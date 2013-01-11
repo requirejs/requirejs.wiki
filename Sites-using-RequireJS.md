@@ -1,0 +1,15 @@
+# List of sites using RequireJS curated by the community
+
+ - [Adobe Brackets](http://brackets.io/)
+   - Open-source code editor. [Github Repo](https://github.com/adobe/brackets/).
+ - [BBC](http://www.bbc.co.uk)
+   - Used across entire website. [Framework info](http://www.bbc.co.uk/frameworks/requirejs).
+ - [BrowserQuest](http://browserquest.mozilla.org/)
+ - [Cloud9 IDE](https://c9.io/)
+   - [Github Repo](https://github.com/ajaxorg/cloud9)
+ - [Etsy](http://www.etsy.com/)
+ - [Hallmark](http://www.hallmark.com)
+ - [Instagram](http://instagram.com)
+ - [The Motley Fool](http://www.fool.com)
+ - [SoundCloud](https://soundcloud.com)
+ - [USA Today](http://www.usatoday.com)
