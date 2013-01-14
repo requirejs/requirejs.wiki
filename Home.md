@@ -7,6 +7,7 @@
 * [[Recipes]]: A set of code recipes that use RequireJS or related modular tools.
 * [[Test Frameworks]]: How to get RequireJS working with different test frameworks.
 * [[AMD API Shims]]: Smaller AMD providers that can be used after optimization builds have been done.
+* [[Sites using RequireJS]]
 
 -------------
 
