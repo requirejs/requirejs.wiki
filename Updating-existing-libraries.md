@@ -37,7 +37,7 @@ Normally you **should not** register a named module, but instead register as an 
 
 This allows users of your code to rename your library to a name suitable for their project layout. It also allows them to map your module to a dependency name that is used by other libraries. For instance, Zepto.js can be mapped to fulfill the module duty for the 'jquery' module ID.
 
-There are is a notable exception that does register as a named module: jQuery.
+There is a notable exception that does register as a named module: jQuery.
 
 It does so because it is commonly used as a dependency by other libraries, and so it is common for other code to use 'jquery' as the agreed-upon name for these dependencies. This allows those other dependencies to share the same module instance.
 
