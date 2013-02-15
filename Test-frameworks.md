@@ -172,3 +172,10 @@ Squire.js is a tool that allows you to mock your AMD modules dependencies for ea
 ### The Squire
 
 ![Squire.js - The Squire](http://f.cl.ly/items/2e3f3x3b0K132R3c2t06/squire.png)
+
+## [testacular.js](https://github.com/testacular/testacular) 
+
+Test runner that captures browsers and runs them quietly in the background - connect whichever browsers you like.  All reporting is in one place, PhantomJS is captured by default and has Jasmine and Mocha adapters.  See https://github.com/testacular/testacular/wiki/RequireJS
+
+Note! (Jan 2103) You must be using an *edge* version of testacular to get the REQUIRE and REQUIREJS adapters.
+
