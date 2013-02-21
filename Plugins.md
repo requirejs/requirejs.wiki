@@ -85,7 +85,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [feature](https://github.com/jensarps/AMD-feature) by Jens Arps
   - Load different implementations of same functionality by providing an implementation map or feature tests
  - [require-is](https://github.com/guybedford/require-is) by Guy Bedford
-  - Conditional script loading and optimizer build variation. Also useful as a base for writing feature-detected polyfills such as [selector](https://github.com/guybedford/selector) and [json](https://github.com/guybedford/json).
+  - Conditional script loading and optimizer build variation. Also useful as a base for writing feature-detected polyfills such as [json](https://github.com/guybedford/json).
  - [require-inline](https://github.com/guybedford/require-inline) by Guy Bedford
   - Allows for synchronous inline script requires, useful for instant progressive enhancement of HTML while the HTML page is still streaming.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
@@ -96,3 +96,5 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
  - [priv](https://github.com/brettz9/asyouwish/tree/master/requirejsPrivPlugin) by Brett Zamir
   - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
+ - [amdquery](https://github.com/guybedford/amdquery) by Guy Bedford
+  - A modular selector utility, using a dynamic querySelector polyfill and designed to work with custom addons for DOM manipulation, eventing etc. including build support.
