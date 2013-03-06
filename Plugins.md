@@ -10,8 +10,9 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [Official Plugins](#official)
  - [File Type](#file_type)
  - [Templating](#templating)
- - [Unit Test](#unit_test)
+ - [Unit Testing](#unit_test)
  - [Script Helpers](#script)
+ - [Miscellaneous](#misc)
 
 
 ## <a href="#official" name="official">Official Plugins</a>
@@ -27,7 +28,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [order](http://requirejs.org/docs/api.html#order) by James Burke
    - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. Only works with RequireJS, not other AMD loaders. **Only works in RequireJS 1.0, not in RequireJS 2.0**. Use [shim config](http://requirejs.org/docs/api.html#config-shim) or the step plugin instead.
 
-## <a href="#file_type" name="file_type">File type</a>
+## <a href="#file_type" name="file_type">File Type</a>
 
  - [cs](https://github.com/jrburke/require-cs) by James Burke
    - Load CoffeeScript files and also compiles modules into JavaScript during optimization.
@@ -58,13 +59,13 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [speck] (https://github.com/wshaver/speck) by Will Shaver
    - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
 
-## <a href="#unit_test" name="unit_test">Unit test</a>
+## <a href="#unit_test" name="unit_test">Unit Testing</a>
 
  - [factory](https://github.com/tigbro/requirejs-factory-plugin) by Tobias Bosch
    - Allow calling the module factory function multiple times passing different mock objects.
 
 
-## <a href="#script" name="script">Script helpers</a>
+## <a href="#script" name="script">Script Helpers</a>
 
  - [async](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load asynchronous scripts (e.g. Google Maps) and also for JSONP.
@@ -100,3 +101,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - A modular selector utility, using a dynamic querySelector polyfill and designed to work with custom addons for DOM manipulation, eventing etc. including build support.
  - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
   - Boilerplate-free creation of nested namespaces.
+
+## <a href="#misc" name="misc">Miscellaneous</a>
+ - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
+  - An experimental Service Locator implementation that doesn't require consumer modules to know about a global Service Registry.
