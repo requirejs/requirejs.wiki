@@ -98,3 +98,5 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
  - [amdquery](https://github.com/guybedford/amdquery) by Guy Bedford
   - A modular selector utility, using a dynamic querySelector polyfill and designed to work with custom addons for DOM manipulation, eventing etc. including build support.
+ - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
+  - Boilerplate-free creation of nested namespaces.
