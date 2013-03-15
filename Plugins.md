@@ -98,9 +98,11 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [priv](https://github.com/brettz9/asyouwish/tree/master/requirejsPrivPlugin) by Brett Zamir
   - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
  - [amdquery](https://github.com/guybedford/amdquery) by Guy Bedford
-  - A modular selector utility, using a dynamic querySelector polyfill and designed to work with custom addons for DOM manipulation, eventing etc. including build support.
+  - A small modular jQuery replacement. Includes bridges to Ender modules for DOM manipulation and eventing and allows customization support.
  - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
   - Boilerplate-free creation of nested namespaces.
+ - [amd-version](https://github.com/guybedford/amd-version) by Guy Bedford
+  - Load module versions based on semver ranges.
 
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
