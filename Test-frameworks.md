@@ -8,32 +8,30 @@ Buster currently supports testing async code using the `run` callback. They are 
 but I prefer using the run callback.
 
 ```html
-        <link rel="stylesheet" href="../scripts/spec/buster-test.css"/>
-        <script type="text/javascript" src="../scripts/spec/buster-test.js"></script>
-        <script type="text/javascript" src="../scripts/lib/require.js"></script>
+<link rel="stylesheet" href="../scripts/spec/buster-test.css"/>
+<script type="text/javascript" src="../scripts/spec/buster-test.js"></script>
+<script type="text/javascript" src="../scripts/lib/require.js"></script>
 
-        <script>
-            var assert = buster.assert;
-            buster.testCase("Buster specs", function(run){
-                require.config({baseUrl:"/path/to/js"});
-                require(["mymodule"],function(module) {
-                   
-                    run({
-                       setUp : function() {
+<script>
+    var assert = buster.assert;
+    buster.testCase("Buster specs", function(run){
+        require.config({baseUrl:"/path/to/js"});
+        require(["mymodule"],function(module) {
+           
+            run({
+               setUp : function() {
 
-                       },
-                       "some test" : function(done) {
-                          module.somethingAsync({herp:"derp"}, function(something) {
-                               assert(something);
-                               done();
-                          }) 
-                        }
-                    });
-                });
+               },
+               "some test" : function(done) {
+                  module.somethingAsync({herp:"derp"}, function(something) {
+                       assert(something);
+                       done();
+                  }) 
+                }
             });
-        </script>
-
-
+        });
+    });
+</script>
 ```
 
 ## Jasmine / travis-ci
