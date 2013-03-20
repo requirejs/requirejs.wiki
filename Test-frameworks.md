@@ -41,6 +41,9 @@ https://github.com/tkellen/requirejs-library-skeleton
 
 http://manuel.kiessling.net/2012/03/30/true-universal-javascript-modules-with-write-once-run-anywhere-jasmine-specs/
 
+## Mocha
+https://github.com/clubajax/mocha-bootstrap
+
 ## JsTestDriver
 
 Two things are required to test AMD modules using require.js with JsTestDriver.
@@ -178,4 +181,3 @@ Squire.js is a tool that allows you to mock your AMD modules dependencies for ea
 Test runner that captures browsers and runs them quietly in the background - connect whichever browsers you like.  All reporting is in one place, PhantomJS is captured by default and has Jasmine and Mocha adapters.  See https://github.com/testacular/testacular/wiki/RequireJS
 
 Note! (Jan 2103) You must be using an *edge* version of testacular to get the REQUIRE and REQUIREJS adapters.
-
