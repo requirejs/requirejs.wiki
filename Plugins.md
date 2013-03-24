@@ -101,8 +101,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - A small modular jQuery replacement. Includes bridges to Ender modules for DOM manipulation and eventing and allows customization support.
  - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
   - Boilerplate-free creation of nested namespaces.
- - [amd-version](https://github.com/guybedford/amd-version) by Guy Bedford
-  - Load module versions based on semver ranges.
 
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
