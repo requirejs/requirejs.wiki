@@ -33,6 +33,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Load CoffeeScript files and also compiles modules into JavaScript during optimization.
  - [amd-loader](https://github.com/guybedford/amd-loader) by Guy Bedford
    - A base plugin helper to easily make template and compiler plugins.
+ - [ES6](https://github.com/guybedford/es6) by Guy Bedford
+   - Dynamically load and build ES6 modules to ES5 using Traceur.
  - [font](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads web fonts using the [WebFont Loader API](https://code.google.com/apis/webfonts/docs/webfont_loader.html).
  - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
