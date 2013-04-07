@@ -29,9 +29,10 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Evaluate scripts in sequence. Useful for non-AMD modules which should be loaded in sequence. Only works with RequireJS, not other AMD loaders. **Only works in RequireJS 1.0, not in RequireJS 2.0**. Use [shim config](http://requirejs.org/docs/api.html#config-shim) or the step plugin instead.
 
 ## <a href="#file_type" name="file_type">File Type</a>
-
  - [cs](https://github.com/jrburke/require-cs) by James Burke
    - Load CoffeeScript files and also compiles modules into JavaScript during optimization.
+ - [amd-loader](https://github.com/guybedford/amd-loader) by Guy Bedford
+   - A base plugin helper to easily make template and compiler plugins.
  - [font](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads web fonts using the [WebFont Loader API](https://code.google.com/apis/webfonts/docs/webfont_loader.html).
  - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
@@ -46,7 +47,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Extends require-css, allowing for LESS injection and builds.
 
 ## <a href="#templating" name="templating">Templating</a>
-
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
    - For [jade](http://jade-lang.com/) templates.
  - [handlebars](https://github.com/SlexAxton/require-handlebars-plugin) and [sc-handlebars](https://github.com/SlexAxton/sc-handlebars) by Alex Sexton
