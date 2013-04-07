@@ -36,7 +36,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [ES6](https://github.com/guybedford/es6) by Guy Bedford
    - Dynamically load and build ES6 modules using Traceur.
  - [CJS](https://github.com/guybedford/cjs) by Guy Bedford
-   - Load CommonJS modules from AMD dynamically supporting cross origin and builds.
+   - Load CommonJS modules from RequireJS dynamically supporting cross origin and builds.
  - [font](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads web fonts using the [WebFont Loader API](https://code.google.com/apis/webfonts/docs/webfont_loader.html).
  - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
