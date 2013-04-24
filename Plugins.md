@@ -65,8 +65,10 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
 ## <a href="#unit_test" name="unit_test">Unit Testing</a>
 
- - [factory](https://github.com/tigbro/requirejs-factory-plugin) by Tobias Bosch
+ - [factory](https://github.com/tigbro/requirejs-factory-plugin) by Tobias Bosch  **(Obsolete: Overcome by another project)**
    - Allow calling the module factory function multiple times passing different mock objects.
+***
+
 
 
 ## <a href="#script" name="script">Script Helpers</a>
