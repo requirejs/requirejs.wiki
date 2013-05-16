@@ -16,3 +16,4 @@
 * [RequireJS project page](http://requirejs.org) (external)
 * Advanced Recipes
     * [[Fine-grained URL control]]
+    * [example-libglobal](https://github.com/requirejs/example-libglobal): This is an example of building a JavaScript library with AMD modules and using requirejs while in dev, but then building a file for distribution that does not require an AMD loader. The built file will work either with browser globals or with an AMD loader.
