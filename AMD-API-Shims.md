@@ -4,6 +4,7 @@ These are some AMD API providers that can be used after a build is done and no d
 * <https://gist.github.com/3861744> AMD in 11 lines of code. No script loading. It offers a valid subset of AMD features for browsers (so you can switch to a loader at any time). Intended for distributing browser builds of your library to folks that don't use a script loader.
 * [Vaccine](http://www.vaccinejs.com): Configureable AMD (and CommonJS) shims for libraries. Takes your library's specific needs into account to keep the size as small as possible.
 * [define.isDefined](https://github.com/spadgos/almond): Fork of Almond which adds a simple method to check whether a particular module has been defined.
+* [require.r.js](https://github.com/lubino/webJS/tree/gh-pages/lib): Tracks RequireJS features, but cuts out dynamic loading. It is like almond, but you not needed to run all "define"s in right order. It has only 295 bytes and it doesn't define any global variables (instead of "define" and "require" functions).
 
 ---------
 
