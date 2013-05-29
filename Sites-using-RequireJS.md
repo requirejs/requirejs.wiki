@@ -18,4 +18,4 @@
  - [Backcountry](http://www.backcountry.com)
 
 # List of Frameworks using RequireJS
-[Apache Tapestry](http://tapestry.apache.org), a Java component web framework makes extensive use of RequireJS in its 5.4 release (currently in alpha).
+[Apache Tapestry](http://tapestry.apache.org), an open-source, Java-based, component web framework, makes extensive use of RequireJS in its 5.4 release (currently in alpha).
