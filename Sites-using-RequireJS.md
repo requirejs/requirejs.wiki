@@ -16,3 +16,6 @@
  - [USA Today](http://www.usatoday.com)
  - [RTT](http://www.rtt.ag)
  - [Backcountry](http://www.backcountry.com)
+
+# List of Frameworks using RequireJS
+[Apache Tapestry](http://tapestry.apache.org)'s new 5.4 release (currently in alpha) makes extensive use of RequireJS.
