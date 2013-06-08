@@ -1,6 +1,6 @@
 A community maintained list of instructions on how to use RequireJS with different test frameworks. 
 
-Also check out [amd-testing](http://github.com/geddesign/amd-testing) for working examples of testing AMD modules with busterjs, mocha, nodeunit, qunit, and jasmine. 
+Also check out [amd-testing](https://github.com/geddski/amd-testing) for working examples of testing AMD modules with busterjs, mocha, nodeunit, qunit, and jasmine. 
 
 ## Buster JS
 
