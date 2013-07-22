@@ -63,13 +63,15 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [speck] (https://github.com/wshaver/speck) by Will Shaver
    - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
 
+## <a href="#i18n" name="i18n">Localization/Internationalization</a>
+ - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
+  - Localization with l20n.
+
 ## <a href="#unit_test" name="unit_test">Unit Testing</a>
 
  - [factory](https://github.com/tigbro/requirejs-factory-plugin) by Tobias Bosch  **(Obsolete: Overcome by another project)**
    - Allow calling the module factory function multiple times passing different mock objects.
 ***
-
-
 
 ## <a href="#script" name="script">Script Helpers</a>
 
