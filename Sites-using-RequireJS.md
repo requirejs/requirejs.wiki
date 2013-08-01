@@ -5,6 +5,7 @@
  - [BBC](http://www.bbc.co.uk)
    - Used across entire website. [Framework info](http://www.bbc.co.uk/frameworks/requirejs).
  - [BrowserQuest](http://browserquest.mozilla.org/)
+ - [Coursera](https://www.coursera.org)
  - [Cloud9 IDE](https://c9.io/)
    - [Github Repo](https://github.com/ajaxorg/cloud9)
  - [Disney Create](http://disney.go.com/create/)
