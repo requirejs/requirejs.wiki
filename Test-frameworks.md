@@ -2,37 +2,9 @@ A community maintained list of instructions on how to use RequireJS with differe
 
 Also check out [amd-testing](https://github.com/geddski/amd-testing) for working examples of testing AMD modules with busterjs, mocha, nodeunit, qunit, and jasmine. 
 
-## Buster JS
+## Intern
 
-Buster currently supports testing async code using the `run` callback. They are also working on a buster-amd extension
-but I prefer using the run callback.
-
-```html
-<link rel="stylesheet" href="../scripts/spec/buster-test.css"/>
-<script type="text/javascript" src="../scripts/spec/buster-test.js"></script>
-<script type="text/javascript" src="../scripts/lib/require.js"></script>
-
-<script>
-    var assert = buster.assert;
-    buster.testCase("Buster specs", function(run){
-        require.config({baseUrl:"/path/to/js"});
-        require(["mymodule"],function(module) {
-           
-            run({
-               setUp : function() {
-
-               },
-               "some test" : function(done) {
-                  module.somethingAsync({herp:"derp"}, function(something) {
-                       assert(something);
-                       done();
-                  }) 
-                }
-            });
-        });
-    });
-</script>
-```
+[Intern](http://theintern.io/) supports AMD modules by default.
 
 ## Jasmine / travis-ci
 https://github.com/tkellen/requirejs-library-skeleton
@@ -170,10 +142,38 @@ Squire.js is a tool that allows you to mock your AMD modules dependencies for ea
 - Support for non-default Require.js contexts.
 - Used for testing real applications everyday.
 
-### The Squire
-
-![Squire.js - The Squire](http://f.cl.ly/items/2e3f3x3b0K132R3c2t06/squire.png)
-
 ## [Karma (previously testacular.js)](http://karma-runner.github.io) 
 
 Test runner that captures browsers and runs them quietly in the background - connect whichever browsers you like.  All reporting is in one place, PhantomJS is captured by default and has Jasmine and Mocha adapters.  See http://karma-runner.github.io/0.8/plus/RequireJS.html
+
+## Buster JS
+
+Buster currently supports testing async code using the `run` callback. They are also working on a buster-amd extension
+but I prefer using the run callback.
+
+```html
+<link rel="stylesheet" href="../scripts/spec/buster-test.css"/>
+<script type="text/javascript" src="../scripts/spec/buster-test.js"></script>
+<script type="text/javascript" src="../scripts/lib/require.js"></script>
+
+<script>
+    var assert = buster.assert;
+    buster.testCase("Buster specs", function(run){
+        require.config({baseUrl:"/path/to/js"});
+        require(["mymodule"],function(module) {
+           
+            run({
+               setUp : function() {
+
+               },
+               "some test" : function(done) {
+                  module.somethingAsync({herp:"derp"}, function(something) {
+                       assert(something);
+                       done();
+                  }) 
+                }
+            });
+        });
+    });
+</script>
+```
