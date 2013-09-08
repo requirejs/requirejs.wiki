@@ -87,7 +87,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Load mootools classes.
  - [use](http://tbranyen.com/post/amdrequirejs-shim-plugin-for-loading-incompatible-javascript) by Tim Branyen
   - Load JS files that aren't wrapped into define calls with the option to set dependencies and the value that should be used by the module.
- - [wrap](https://github.com/geddesign/wrapjs) by Dave Geddes
+ - [wrap](https://github.com/geddski/wrapjs) by Dave Geddes
   - Wrap regular scripts as AMD modules.
  - [cache](https://github.com/jensarps/AMD-cache) by Jens Arps
   - Store modules in localStorage
