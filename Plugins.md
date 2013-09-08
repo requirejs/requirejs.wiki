@@ -83,8 +83,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Load [Google APIs](http://code.google.com/apis/loader/) asynchronously.
  - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load scripts without appending the ".js" extension, useful for dynamic scripts.
- - [mootools](https://github.com/xsokev/mootools-requirejs-plugin) by Kevin Armstrong
-   - Load mootools classes.
  - [use](http://tbranyen.com/post/amdrequirejs-shim-plugin-for-loading-incompatible-javascript) by Tim Branyen
   - Load JS files that aren't wrapped into define calls with the option to set dependencies and the value that should be used by the module.
  - [wrap](https://github.com/geddski/wrapjs) by Dave Geddes
