@@ -105,26 +105,7 @@ More info about the [Simplified CJS Wrapper at RequireJS documentation](http://r
 ## <a href="#sync-require" name="sync-require">Notes about synchronous `require()`</a>
 
 On a *standard* AMD module you can use a synchronous `require()` as long as the
-module was already registered for that *context*, lets suppose we have
-2 modules registered inside a single file:
-
-```js
-// using named modules since we have multiple modules in the same file
-
-define('foo', function(){
-    return 'Lorem Ipsum';
-});
-
-define('bar', ['require'], function(require){
-    // note that we are setting require as a dependency and doing a synchronous
-    // require (pasing a module ID string instead of a dependency array)
-    console.log( require('foo') );
-});
-```
-
-The example code above will work since `foo` was defined before the synchronous
-`require()` was called. This would also work:
-
+module was already registered for that *context*:
 
 ```js
 define(['require', 'lorem/ipsum'], function(require){
