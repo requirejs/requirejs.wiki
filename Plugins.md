@@ -93,8 +93,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Load different implementations of same functionality by providing an implementation map or feature tests
  - [require-is](https://github.com/guybedford/require-is) by Guy Bedford
   - Conditional script loading and optimizer build variation. Also useful as a base for writing feature-detected polyfills such as [json](https://github.com/guybedford/json).
- - [require-inline](https://github.com/guybedford/require-inline) by Guy Bedford
-  - Allows for synchronous inline script requires, useful for instant progressive enhancement of HTML while the HTML page is still streaming.
+the HTML page is still streaming.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
  - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
@@ -103,8 +102,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
  - [priv](https://github.com/brettz9/asyouwish/tree/master/requirejsPrivPlugin) by Brett Zamir
   - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
- - [amdquery](https://github.com/guybedford/amdquery) by Guy Bedford
-  - A small modular jQuery replacement. Includes bridges to Ender modules for DOM manipulation and eventing and allows customization support.
  - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
   - Boilerplate-free creation of nested namespaces.
  - [rq](https://github.com/asengupta/requirejs-q) by Avishek Sen Gupta
