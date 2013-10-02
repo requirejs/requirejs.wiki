@@ -62,6 +62,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For mustache templates, compiles templates during build.
  - [speck] (https://github.com/wshaver/speck) by Will Shaver
    - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
+ - [underscore](https://github.com/dciccale/requirejs-underscore-tpl) by Denis Ciccale
+   - For [underscore](http://underscorejs.org/#template) templates.
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
