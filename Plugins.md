@@ -64,6 +64,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
  - [underscore](https://github.com/dciccale/requirejs-underscore-tpl) by Denis Ciccale
    - For [underscore](http://underscorejs.org/#template) templates.
+ - [Lo-Dash Template Loader](https://github.com/tbranyen/lodash-template-loader) by Tim Branyen
+   - For [Lo-Dash](http://lodash.com/docs#template) or [underscore](http://underscorejs.org/#template) templates.  Always serves the compiled function, default extension and root, configurable tempateSettings, and works in R.js, Dojo, and Curl.js loaders.
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
