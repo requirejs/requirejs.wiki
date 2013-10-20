@@ -19,4 +19,5 @@
  - [Backcountry](http://www.backcountry.com)
 
 # List of Frameworks using RequireJS
-[Apache Tapestry](http://tapestry.apache.org), an open-source, Java-based, component web framework, makes extensive use of RequireJS in its 5.4 release (currently in alpha).
+ - [Apache Tapestry](http://tapestry.apache.org), an open-source, Java-based, component web framework, makes extensive use of RequireJS in its 5.4 release (currently in alpha)
+ - [HearsayRequireJSBundle](https://github.com/hearsayit/HearsayRequireJSBundle) - the bundle that provides integration of RequireJS with [Symfony2](http://symfony.com) (PHP-based Web application framework for MVC applications)
