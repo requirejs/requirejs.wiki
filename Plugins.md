@@ -95,8 +95,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
   - Store modules in localStorage
  - [feature](https://github.com/jensarps/AMD-feature) by Jens Arps
   - Load different implementations of same functionality by providing an implementation map or feature tests
- - [require-is](https://github.com/guybedford/require-is) by Guy Bedford
-  - Conditional script loading and optimizer build variation. Also useful as a base for writing feature-detected polyfills such as [json](https://github.com/guybedford/json).
 the HTML page is still streaming.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
