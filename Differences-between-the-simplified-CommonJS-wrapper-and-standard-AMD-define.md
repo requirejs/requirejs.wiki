@@ -138,7 +138,7 @@ dependency before calling the definition function:
 
 ```js
 define(function(require){
-    // this will work since RequireJS will threat module as CJS
+    // this will work since RequireJS will treat module as CJS
     console.log( require('dolor/amet') );
 });
 ```
