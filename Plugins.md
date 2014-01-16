@@ -112,3 +112,5 @@ the HTML page is still streaming.
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
   - An experimental Service Locator implementation that doesn't require consumer modules to know about a global Service Registry.
+ - [proc](https://github.com/gamtiq/amd-proc-plugin) by Denis Sikuler
+  - Loads text/html file using some plugin (`text!` by default), applies some procedure/transformation to file's content and returns result of transformation.
