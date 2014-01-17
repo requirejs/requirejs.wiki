@@ -114,3 +114,5 @@ the HTML page is still streaming.
   - An experimental Service Locator implementation that doesn't require consumer modules to know about a global Service Registry.
  - [proc](https://github.com/gamtiq/amd-proc-plugin) by Denis Sikuler
   - Loads text/html file using some plugin (`text!` by default), applies some procedure/transformation to file's content and returns result of transformation.
+ - [view](https://github.com/gamtiq/amd-view-plugin) by Denis Sikuler
+  - Loads text/html file using `text!` plugin, parses and processes dependency directives in the file content, removes/replaces them in the content and loads the specified dependencies before returning result. The "refined" file content will be returned as resource value.
