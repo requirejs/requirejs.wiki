@@ -7,9 +7,11 @@ Also check out [amd-testing](https://github.com/geddski/amd-testing) for working
 [Intern](http://theintern.io/) supports AMD modules by default.
 
 ## Jasmine / travis-ci
-https://github.com/tkellen/requirejs-library-skeleton
+* https://github.com/tkellen/requirejs-library-skeleton
 
-http://manuel.kiessling.net/2012/03/30/true-universal-javascript-modules-with-write-once-run-anywhere-jasmine-specs/
+* http://manuel.kiessling.net/2012/03/30/true-universal-javascript-modules-with-write-once-run-anywhere-jasmine-specs/
+
+* [Jasq](https://github.com/biril/jasq): An AMD dependency injector integrated with Jasmine
 
 ## Mocha
 https://github.com/clubajax/mocha-bootstrap
