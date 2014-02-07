@@ -66,6 +66,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For [underscore](http://underscorejs.org/#template) templates.
  - [Lo-Dash Template Loader](https://github.com/tbranyen/lodash-template-loader) by Tim Branyen
    - For [Lo-Dash](http://lodash.com/docs#template) or [underscore](http://underscorejs.org/#template) templates.  Always serves the compiled function, default extension and root, configurable tempateSettings, and works in R.js, Dojo, and Curl.js loaders.
+ - [html](https://github.com/gartz/html) by Gabriel Reitz Giannattasio
+   - For native HTML parsers (useful with Web Components and AngularJS)
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
