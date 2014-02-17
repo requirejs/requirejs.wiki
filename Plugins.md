@@ -110,6 +110,10 @@ the HTML page is still streaming.
   - Boilerplate-free creation of nested namespaces.
  - [rq](https://github.com/asengupta/requirejs-q) by Avishek Sen Gupta
   - A RequireJS plugin to transparently load modules which return Q promises.
+ - [promise](https://github.com/jokeyrhyme/requirejs-promise) by Ron Waldon
+  - This is a plugin for Require.JS that allows modules to resolve asynchronously via jQuery Promises.
+ - [promiseme](https://github.com/andreineculau/requirejs-promiseme) by Andrei Neculau
+  - Load async modules that return Promises.
 
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
