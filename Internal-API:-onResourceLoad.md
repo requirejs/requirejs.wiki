@@ -42,13 +42,7 @@ Array. An array of dependencies that were specified for the module. Each item of
 
 ### Load after require.js
 
-Load this file after require.js has been loaded. You can either do that via a script tag, or, use the [priority config](http://requirejs.org/docs/api.html#config-priority) to make sure it is the first thing loaded before other modules are traversed:
-
-```javascript
-requirejs.config({
-    priority: ['onResourceLoad']
-});
-```
+Load this file after require.js has been loaded. You can either do that via a script tag, or make sure it is the first thing loaded before other modules are traversed:
 
 That should be it. Your implementation of `onResourceLoad` should be triggered for each module that is loaded and executed.
 
