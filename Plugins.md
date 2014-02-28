@@ -49,6 +49,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Fully compatible CSS requiring and build optimization.
  - [require-less](https://github.com/guybedford/require-less) by Guy Bedford
    - Extends require-css, allowing for LESS injection and builds.
+ - [requirejs-link](https://github.com/gartz/requirejs-link) by Gabriel Reitz Giannattasio
+   - Create link element, detecting it file extension (css or html), append it to DOM and return the element.
 
 ## <a href="#templating" name="templating">Templating</a>
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
