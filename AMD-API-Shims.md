@@ -6,6 +6,7 @@ These are some AMD API providers that can be used after a build is done and no d
 * [Vaccine](http://www.vaccinejs.com): Configureable AMD (and CommonJS) shims for libraries. Takes your library's specific needs into account to keep the size as small as possible.
 * [define.isDefined](https://github.com/spadgos/almond): Fork of Almond which adds a simple method to check whether a particular module has been defined.
 * [require.r.js](https://github.com/lubino/webJS/tree/gh-pages/lib): Has only 295 bytes and it doesn't define any global variables (instead of "define" and "require" functions). Supports unordered definitions, see [readme](https://github.com/lubino/webJS/blob/gh-pages/lib/require.txt)
+* [amdshim](https://github.com/normanzb/amdshim): Super small amd shim with simple path resolution.
 
 ---------
 
