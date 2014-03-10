@@ -50,7 +50,9 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [require-less](https://github.com/guybedford/require-less) by Guy Bedford
    - Extends require-css, allowing for LESS injection and builds.
  - [requirejs-link](https://github.com/gartz/requirejs-link) by Gabriel Reitz Giannattasio
-   - Create link element, detecting it file extension (css or html), append it to DOM and return the element.
+   - Create link element, detecting it file extension (css or html), append it to DOM and return the 
+ - [export](https://github.com/DrSammyD/export) by Sam Armstrong
+   - Loads text files and parses it based on <!-- export --> comments. Converts it into JS during optimization.element. (It's a fork of the text plugin).
 
 ## <a href="#templating" name="templating">Templating</a>
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
