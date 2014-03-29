@@ -181,7 +181,7 @@ but I prefer using the run callback.
 ```
 
 ## grunt-castle
-A unit-testing Grunt plugin for client, server, and client-server AMD code bases.
+A unit-testing Grunt plugin for client, server, and client-server AMD code bases. The plugin eases the pain of unit testing AMD code bases by reducing specification boilerplate, auto-resolving of paths, and auto-wiring and configuring other open source libraries.
 
 - [Overview](http://www.walmartlabs.com/2014/03/28/unit-testing-a-client-server-amd-code-base/)
 - [grunt-castle](https://github.com/walmartlabs/grunt-castle)
