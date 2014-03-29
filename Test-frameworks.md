@@ -179,3 +179,11 @@ but I prefer using the run callback.
     });
 </script>
 ```
+
+## grunt-castle
+A unit-testing Grunt plugin for client, server, and client-server AMD code bases.
+
+- [Overview](http://www.walmartlabs.com/2014/03/28/unit-testing-a-client-server-amd-code-base/)
+- [grunt-castle](https://github.com/walmartlabs/grunt-castle)
+- [Example](https://github.com/jstrimpel/grunt-castle-example)
+- NPM(https://www.npmjs.org/package/grunt-castle)
