@@ -13,7 +13,7 @@
  - [Hallmark](http://www.hallmark.com)
  - [Instagram](http://instagram.com)
  - [The Motley Fool](http://www.fool.com)
- - [Th New York Times](http://www.nytimes.com/)
+ - [The New York Times](http://www.nytimes.com/)
  - [SoundCloud](https://soundcloud.com)
  - [USA Today](http://www.usatoday.com)
  - [RTT](http://www.rtt.ag)
