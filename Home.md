@@ -7,6 +7,7 @@
 * [[Recipes]]: A set of code recipes that use RequireJS or related modular tools.
 * [[Test Frameworks]]: How to get RequireJS working with different test frameworks.
 * [[AMD API Shims]]: Smaller AMD providers that can be used after optimization builds have been done.
+* [[Patterns for separating config from the main module]]: These are some patterns for setting up the config options either before the require.js script tag, or for separating the config options from the main module used on the page.
 * [[Sites using RequireJS]]
 
 -------------
