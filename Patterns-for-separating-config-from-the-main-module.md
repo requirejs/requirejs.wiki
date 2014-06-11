@@ -37,3 +37,18 @@ won't read the HTML file.
   });
 </script>
 ```
+
+### 4 
+
+Load config in html, let main be loaded by config. Works with r.js and makes life easier when using the jasmine-maven plugin for unit tests. 
+
+```html
+<script data-main="scripts/config" src="scripts/vendor/require/require.js"></script>
+```
+config.js: 
+```js
+require.config({
+  // app entry point
+  deps: ["main"],
+  ...
+```
