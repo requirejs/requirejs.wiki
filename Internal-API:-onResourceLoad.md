@@ -59,32 +59,33 @@ require(['onResourceLoad'], function () {
 
 Add your name in this section if you want to be notified to changes in this API.
 
-Taka Kojima (taka.kojima@ff0000.com)
-Ryan Leach (rleach@constantcontact.com)
-Rob Eisenberg (rob@bluespire.com)
-Guy Bedford (guybedford@gmail.com)
-Burkhard Reffeling (burkhard.reffeling@gmail.com)
-Duncan Wong (baduncaduncan@gmail.com)
-Jason Strimpel (jstrimpel@gmail.com)
-Ean Schuessler (ean@brainfood.com)
-Steven Devijver (sdevijver [ta] gmail [tod] com)
-Pekka Lampila (pekka.lampila@iki.fi)
-Mariusz Linkiewicz (linek98@gmail.com)
-Denes Papp (pppdns@gmail.com)
-Brian Wyant (wyantb@gmail.com)
-Steve Mason (smason82@gmail.com)
-Jason Mobley (jdmobley@gmail.com)
-Andrew Wheelwright (wheelwright.tech@gmail.com)
-iThome Taiwan (james@mail.ithome.com.tw)
-Dave Varon (varontron@gmail.com)
-Mateo San Roman (sanromanxp@gmail.com)
-Facundo Cabrera (cabrerafacundo@gmail.com)
-Andrew Smith (andy@robotlovesyou.com)
-Bill Trikalinos (billtrik@skroutz.gr)
-James Whitney (james@whitney.io)
-Ben Babics (bbabics@gmail.com)
-Ryan Gray (ryan.is.gray@gmail.com)
-Matthew Garber (matthew.garber@gmail.com)
-Geoff Jacobsen (geoffjacobsen@gmail.com)
-Lee Goddard (leegee@gmail.com)
-Andriy Mykulyak (mykulyak@gmail.com)
+Taka Kojima (taka.kojima@ff0000.com)<br>
+Ryan Leach (rleach@constantcontact.com)<br>
+Rob Eisenberg (rob@bluespire.com)<br>
+Guy Bedford (guybedford@gmail.com)<br>
+Burkhard Reffeling (burkhard.reffeling@gmail.com)<br>
+Duncan Wong (baduncaduncan@gmail.com)<br>
+Jason Strimpel (jstrimpel@gmail.com)<br>
+Ean Schuessler (ean@brainfood.com)<br>
+Steven Devijver (sdevijver [ta] gmail [tod] com)<br>
+Pekka Lampila (pekka.lampila@iki.fi)<br>
+Mariusz Linkiewicz (linek98@gmail.com)<br>
+Denes Papp (pppdns@gmail.com)<br>
+Brian Wyant (wyantb@gmail.com)<br>
+Steve Mason (smason82@gmail.com)<br>
+Jason Mobley (jdmobley@gmail.com)<br>
+Andrew Wheelwright (wheelwright.tech@gmail.com)<br>
+iThome Taiwan (james@mail.ithome.com.tw)<br>
+Dave Varon (varontron@gmail.com)<br>
+Mateo San Roman (sanromanxp@gmail.com)<br>
+Facundo Cabrera (cabrerafacundo@gmail.com)<br>
+Andrew Smith (andy@robotlovesyou.com)<br>
+Bill Trikalinos (billtrik@skroutz.gr)<br>
+James Whitney (james@whitney.io)<br>
+Ben Babics (bbabics@gmail.com)<br>
+Ryan Gray (ryan.is.gray@gmail.com)<br>
+Matthew Garber (matthew.garber@gmail.com)<br>
+Geoff Jacobsen (geoffjacobsen@gmail.com)<br>
+Lee Goddard (leegee@gmail.com)<br>
+Andriy Mykulyak (mykulyak@gmail.com)<br>
+Anup Bishnoi (pixelsallover@gmail.com)
