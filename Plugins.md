@@ -72,6 +72,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For [Lo-Dash](http://lodash.com/docs#template) or [underscore](http://underscorejs.org/#template) templates.  Always serves the compiled function, default extension and root, configurable tempateSettings, and works in R.js, Dojo, and Curl.js loaders.
  - [html](https://github.com/gartz/html) by Gabriel Reitz Giannattasio
    - For native HTML parsers (useful with Web Components and AngularJS)
+ - [rvc](https://github.com/ractivejs/rvc) by Rich Harris and Martin Kolárik
+   - For [Ractive.js](http://ractivejs.org) templates
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
