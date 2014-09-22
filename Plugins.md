@@ -53,8 +53,6 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Create link element, detecting it file extension (css or html), append it to DOM and return the 
  - [export](https://github.com/DrSammyD/export) by Sam Armstrong
    - Loads text files and parses it based on <!-- export --> comments. Converts it into JS during optimization.element. (It's a fork of the text plugin).
- - [requirejs-fingerprint](https://github.com/meinaart/requirejs-fingerprint) By Meinaart van Straalen
-   - Add a fingerprint when loading a resource via RequireJS while maintaining original module name. Fingerprint can be configured via config.
 
 ## <a href="#templating" name="templating">Templating</a>
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
@@ -93,6 +91,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Load asynchronous scripts (e.g. Google Maps) and also for JSONP.
  - [depend](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load JS files that have dependencies but aren't wrapped into define calls.
+ - [requirejs-fingerprint](https://github.com/meinaart/requirejs-fingerprint) By Meinaart van Straalen
+   - Add a fingerprint when loading a resource via RequireJS while maintaining original module name. Fingerprint can be configured via config.
  - [goog](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load [Google APIs](http://code.google.com/apis/loader/) asynchronously.
  - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
