@@ -39,6 +39,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Load CommonJS modules from RequireJS dynamically supporting cross origin and builds.
  - [font](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads web fonts using the [WebFont Loader API](https://code.google.com/apis/webfonts/docs/webfont_loader.html).
+ - [html](https://github.com/DejaMi/requirejs-html) by DejaMi
+   - Loads HTML files and partials.
  - [image](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Loads image files.
  - [json](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
