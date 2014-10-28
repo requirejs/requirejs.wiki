@@ -55,6 +55,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - Create link element, detecting it file extension (css or html), append it to DOM and return the 
  - [export](https://github.com/DrSammyD/export) by Sam Armstrong
    - Loads text files and parses it based on <!-- export --> comments. Converts it into JS during optimization.element. (It's a fork of the text plugin).
+ - [require-yaml](https://github.com/m90/require-yaml) by Frederik Ring
+   - Loads YAML files and compiles them into plain JavaScript objects using [js-yaml](https://github.com/nodeca/js-yaml), will also work during optimization.
 
 ## <a href="#templating" name="templating">Templating</a>
  - [jade](https://github.com/rocketlabsdev/require-jade) by Dan Williams
