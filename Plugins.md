@@ -134,3 +134,5 @@ the HTML page is still streaming.
   - Loads resource file using specified plugin, applies some procedure/transformation to resource's content and returns result of transformation.
  - [view](https://github.com/gamtiq/amd-view-plugin) by Denis Sikuler
   - Loads text/html file using `text!` plugin, parses and processes dependency directives in the file content, removes/replaces them in the content and loads the specified dependencies before returning result. The "refined" file content will be returned as resource value.
+ - [stub](https://github.com/atesgoral/requirejs-stub) by Ates Goral
+  - Stub loader plugin to completely disable a loader plugin during optimization.
