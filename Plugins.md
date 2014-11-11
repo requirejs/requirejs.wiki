@@ -78,6 +78,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - For native HTML parsers (useful with Web Components and AngularJS)
  - [rvc](https://github.com/ractivejs/rvc) by Rich Harris and Martin Kolárik
    - For [Ractive.js](http://ractivejs.org) templates
+ - [kendo-template](https://github.com/rally25rs/require-kendo-template) by Jeff Valore
+   - For loading Telerik [Kendo UI](http://www.telerik.com/kendo-ui) templates into script elements in the DOM.
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
