@@ -10,6 +10,7 @@
    - [Github Repo](https://github.com/ajaxorg/cloud9)
  - [Disney Create](http://disney.go.com/create/)
  - [Etsy](http://www.etsy.com/)
+ - [Gilt](http://gilt.com)
  - [Hallmark](http://www.hallmark.com)
  - [Instagram](http://instagram.com)
  - [The Motley Fool](http://www.fool.com)
