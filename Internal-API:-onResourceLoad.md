@@ -91,3 +91,4 @@ Andriy Mykulyak (mykulyak@gmail.com)<br>
 Anup Bishnoi (pixelsallover@gmail.com)<br>
 Arvind Bhardwaj (bhardwajsonheight@gmail.com)<br>
 Xavier Zwirtz(me@xavierzwirtz.com)
+Michael Roth(mroth@highbridgecreative.com)
