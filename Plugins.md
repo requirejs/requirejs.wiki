@@ -128,6 +128,8 @@ the HTML page is still streaming.
   - This is a plugin for Require.JS that allows modules to resolve asynchronously via jQuery Promises.
  - [promiseme](https://github.com/andreineculau/requirejs-promiseme) by Andrei Neculau
   - Load async modules that return Promises.
+ - [loader](https://github.com/uhray/requirejs-loader-plugin) by Robert Thompson
+  - Load multiple modules into an one object.
 
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
