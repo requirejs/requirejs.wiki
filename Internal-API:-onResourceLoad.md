@@ -92,3 +92,4 @@ Anup Bishnoi (pixelsallover@gmail.com)<br>
 Arvind Bhardwaj (bhardwajsonheight@gmail.com)<br>
 Xavier Zwirtz(me@xavierzwirtz.com)<br>
 Michael Roth(mroth@highbridgecreative.com)
+Philip Plekhanov(philip@highground.com)
