@@ -22,6 +22,7 @@
  - [Backcountry](http://www.backcountry.com)
  - [Webs](http://www.webs.com/)
  - [Sony Entertainment Network](http://www.sonyentertainmentnetwork.com/)
+ - [Cloud9Trader](https://www.cloud9trader.com/)
 
 # List of Frameworks using RequireJS
  - [Apache Tapestry](http://tapestry.apache.org), an open-source, Java-based, component web framework, makes extensive use of RequireJS in its 5.4 release (currently in alpha)
