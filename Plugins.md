@@ -140,3 +140,7 @@ the HTML page is still streaming.
   - Loads text/html file using `text!` plugin, parses and processes dependency directives in the file content, removes/replaces them in the content and loads the specified dependencies before returning result. The "refined" file content will be returned as resource value.
  - [stub](https://github.com/atesgoral/requirejs-stub) by Ates Goral
   - Stub loader plugin to completely disable a loader plugin during optimization.
+- [bower](https://github.com/RodneyEbanks/requirejs-plugin-bower) by Rodney Ebanks
+  - Plugin for creating & loading Path/Shim configurations automatically from bower.json dependencies.
+- [config](https://github.com/RodneyEbanks/requirejs-plugin-config) by Rodney Ebanks
+  - Plugin for obtaining the requirejs.config object.
