@@ -35,7 +35,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
    - A base plugin helper to easily make template and compiler plugins.
  - [ES6 (Traceur)](https://github.com/guybedford/es6) by Guy Bedford
    - Dynamically load and build ES6 modules using Traceur.
- - [ES6 (Babel)](https://github.com/mikach/requirejs-babel) by Michael Kachanovskyi
+ - [ES6 (Babel)](https://github.com/mikach/requirejs-babel) by Mikach
    - Dynamically load and build ES6 modules using Babel.
  - [CJS](https://github.com/guybedford/cjs) by Guy Bedford
    - Load CommonJS modules from RequireJS dynamically supporting cross origin and builds.
