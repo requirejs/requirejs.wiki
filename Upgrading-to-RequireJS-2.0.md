@@ -69,7 +69,7 @@ If you are using almond, you should also upgrade to 0.1 since it also delays mod
 ### shim config <a name="shim"></a>
 
 The [use](https://github.com/tbranyen/use.js/) and
-[wrap](https://github.com/geddesign/wrapjs) plugins have shown that developers
+[wrap](https://github.com/geddski/wrapjs) plugins have shown that developers
 really want a way to configure dependencies for scripts that do not call
 define() to register a module. I originally thought a developer would not want
 to do this manual configuration, but it seems preferable to either waiting for
@@ -437,4 +437,3 @@ triggering until all modules have loaded.
 
 * [require.js issues](https://github.com/jrburke/requirejs/issues). For require.js itself.
 * [r.js optimizer issues](https://github.com/jrburke/r.js/issues). For the optimizer, r.js.
-
