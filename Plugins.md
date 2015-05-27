@@ -146,3 +146,5 @@ the HTML page is still streaming.
   - Plugin for creating & loading Path/Shim configurations automatically from bower.json dependencies.
  - [config](https://github.com/RodneyEbanks/requirejs-plugin-config) by Rodney Ebanks
   - Plugin for obtaining the requirejs.config object.
+ - [rq-dir](https://github.com/dbartholomae/node-rq-dir) by Daniel Bartholomae
+  - Plugin for rescursively requiring files from a directory when using RequireJS in Node.js
