@@ -12,7 +12,6 @@
  - [Etsy](http://www.etsy.com/)
  - [Gilt](http://gilt.com)
  - [Hallmark](http://www.hallmark.com)
- - [Instagram](http://instagram.com)
  - [The Motley Fool](http://www.fool.com)
  - [The New York Times](http://www.nytimes.com/)
  - [The Typing Cat](http://thetypingcat.com/)
