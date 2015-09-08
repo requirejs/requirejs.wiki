@@ -96,3 +96,4 @@ Philip Plekhanov(philip@highground.com)<br>
 Alexey Babik (alexey.babik@gmail.com)<br>
 Fahim Farook (fahim@fahimfarook.me)<br>
 Kirill Berezin (enelar@exsul.net)<br>
+Rob Simpson (rsimpson2@me.com)<br>
