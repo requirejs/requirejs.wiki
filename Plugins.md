@@ -70,6 +70,8 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [micro-templates](https://github.com/eeroan/requirejs-tpl) Updated fork by Eero Anttila. This version works with latest r.js and with both Node and Rhino. The implementation is based on latest text plugin and latest _.template
  - [mustache / hogan](https://github.com/millermedeiros/requirejs-hogan-plugin) by Miller Medeiros
    - For mustache templates, compiles templates during build.
+ - [mustache](https://github.com/daytona/requirejs-mustache-loader) by Carl Törnqvist
+   - Load Mustache templates dynamically, compile during build and *automatically resolve partials*
  - [speck] (https://github.com/wshaver/speck) by Will Shaver
    - For using [linkedin dustjs] (https://github.com/linkedin/dustjs) templates in [Backbone] (https://github.com/documentcloud/backbone/) views.
  - [underscore](https://github.com/dciccale/requirejs-underscore-tpl) by Denis Ciccale
