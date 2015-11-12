@@ -55,7 +55,7 @@ require.config({
 
 ### 5
 
-This one is a slight hack. Create a require object with a config function that replaces itself. The advantage is you can have many different main files that use the same config and none of your existing js files have to change - only your HTML. It also plays nicely with `r.js`.
+This one is a slight hack. It uses the pattern in #1, but also works with r.js. Create a require object with a config function that replaces itself. The advantage is you can have many different main files that use the same config and none of your existing js files have to change - only your HTML. It also plays nicely with `r.js`.
 
 ```html
 <script>var require = {config: function (c) {require = c}}</script>
