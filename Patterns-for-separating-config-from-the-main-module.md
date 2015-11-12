@@ -52,3 +52,22 @@ require.config({
   deps: ["main"],
   ...
 ```
+
+### 5
+
+This one is a slight hack. Create a require object with a config function that replaces itself. The advantage is you can have many different main files that use the same config and none of your existing js files have to change - only your HTML. It also plays nicely with `r.js`.
+
+```html
+<script>var require = {config: function (c) {require = c}}</script>
+<script src="js/config.js"></script>
+<script data-main="js/main.js" src="js/require.js"></script>
+```
+
+in `config.js`:
+
+```
+require.config({
+    ...
+})
+```
+as usual.
