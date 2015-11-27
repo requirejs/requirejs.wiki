@@ -150,3 +150,5 @@ the HTML page is still streaming.
   - Plugin for obtaining the requirejs.config object.
  - [rq-dir](https://github.com/dbartholomae/node-rq-dir) by Daniel Bartholomae
   - Plugin for rescursively requiring files from a directory when using RequireJS in Node.js
+ - [lodash-requirejs-loader-plugin](https://github.com/mokkabonna/lodash-requirejs-loader-plugin) by Martin Hansen
+  - Load lodash AMD with **_!map,reduce,flatten** syntax. Avoids build bloat. Optimized loading during development.
