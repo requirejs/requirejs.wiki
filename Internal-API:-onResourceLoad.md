@@ -97,4 +97,5 @@ Alexey Babik (alexey.babik@gmail.com)<br>
 Fahim Farook (fahim@fahimfarook.me)<br>
 Kirill Berezin (enelar@exsul.net)<br>
 Rob Simpson (rsimpson2@me.com)<br>
+Evgeny Vyushin (e@vyushin.ru)<br>
 Thomas Sörensen ((scaryxited [ta] gmail [tod] com))<br>
