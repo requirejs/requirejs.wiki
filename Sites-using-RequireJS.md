@@ -17,6 +17,7 @@
  - [The Typing Cat](http://thetypingcat.com/)
  - [SoundCloud](https://soundcloud.com)
  - [USA Today](http://www.usatoday.com)
+ - [PsychicWorld](https://www.psychicworld.com/)
  - [RTT](http://www.rtt.ag)
  - [Backcountry](http://www.backcountry.com)
  - [Webs](http://www.webs.com/)
