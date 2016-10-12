@@ -71,3 +71,10 @@ require.config({
 })
 ```
 as usual.
+
+### 6
+
+```html
+<script>var require = { deps : [ 'main' ] , /* ... */ }</script>
+<script src="path/to/require.js"></script>
+```
