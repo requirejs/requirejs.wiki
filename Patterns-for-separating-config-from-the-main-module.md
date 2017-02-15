@@ -78,3 +78,22 @@ as usual.
 <script>var require = { deps : [ 'main' ] , /* ... */ }</script>
 <script src="path/to/require.js"></script>
 ```
+
+### 7
+Define and load the config first, then load the require lib, defining the main file to run. This way you can reuse the same config for different main files.
+
+```html
+<script src="/js/require.config.js"></script>
+<script src="{$pathTo}/require.js" data-main="/js/{$canUseDifferent}.main.js" ></script>
+```
+
+The  `/js/require.config.js` file looks like this:
+```JS
+var require = {
+    baseUrl: '/where/my/libs/are/',
+    waitSeconds: 0,
+    paths: {
+        'myLibs': 'path/to/myLib.min'
+    }
+};
+```
