@@ -55,7 +55,7 @@ For your code, please always start with an anonymous define() call, and then if 
 
 The [umdjs/umd](https://github.com/umdjs/umd) project has some code suggestions for different scenarios, but these forms are suggested for most web based libraries:
 
-* [AMD + Web Globals](https://github.com/umdjs/umd/blob/master/amdWeb.js)
+* [AMD](https://github.com/umdjs/umd/blob/master/templates/amdWeb.js) + [Web Globals](https://github.com/umdjs/umd/blob/master/templates/amdWebGlobal.js)
 * [jQuery Plugin](https://github.com/umdjs/umd/blob/master/jqueryPlugin.js)
 if ( typeof define === "function" && define.amd ) {
 	define( "jquery", [], function() {
