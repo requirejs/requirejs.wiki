@@ -57,14 +57,13 @@ The [umdjs/umd](https://github.com/umdjs/umd) project has some code suggestions 
 
 * [AMD](https://github.com/umdjs/umd/blob/master/templates/amdWeb.js) + [Web Globals](https://github.com/umdjs/umd/blob/master/templates/amdWebGlobal.js)
 * [jQuery Plugin](https://github.com/umdjs/umd/blob/master/jqueryPlugin.js)
+
+```javascript
 if ( typeof define === "function" && define.amd ) {
 	define( "jquery", [], function() {
 		return jQuery;
 	});
 }
-
-
-
 
 var
 	// Map over jQuery in case of overwrite
@@ -83,3 +82,4 @@ jQuery.noConflict = function( deep ) {
 	}
 
 	return jQuery;
+```
