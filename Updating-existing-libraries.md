@@ -82,4 +82,5 @@ jQuery.noConflict = function( deep ) {
 	}
 
 	return jQuery;
+}
 ```
