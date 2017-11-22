@@ -79,12 +79,13 @@ Despite QUnit having problems being loaded as an async module, you can get it to
 <head>
 	<meta charset="utf-8">
 	<title>QUnit Test Suite</title>
-	<link rel="stylesheet" href="qunit-git.css">
+	<link rel="stylesheet" href="qunit.css">
+	<script src="qunit.js"></script>
 	<script data-main="main" type="text/javascript" src="libs/require.js"></script>
-	<script src="libs/qunit-git.js"></script>
 	<script type="text/javascript">
+		// make sure QUnit does not start tests automatically
+		QUnit.config.autostart = false;
 		window.addEventListener("load", function onLoad() {
-			QUnit.config.autostart = false;
                         // Without this setTimeout, the specs don't always get execute in webKit browsers
 
 			setTimeout(function () {
