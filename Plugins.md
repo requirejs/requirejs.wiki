@@ -87,7 +87,7 @@ For info about how to use and/or write plugins, [check the documentation](http:/
 
 ## <a href="#i18n" name="i18n">Localization/Internationalization</a>
  - [l20n](https://github.com/fernandogmar/L20n-RequireJS) by Fernando Gómez
-  - Localization with l20n.
+   - Localization with l20n.
 
 ## <a href="#unit_test" name="unit_test">Unit Testing</a>
 
@@ -108,47 +108,47 @@ For info about how to use and/or write plugins, [check the documentation](http:/
  - [noext](https://github.com/millermedeiros/requirejs-plugins) by Miller Medeiros
    - Load scripts without appending the ".js" extension, useful for dynamic scripts.
  - [use](http://tbranyen.com/post/amdrequirejs-shim-plugin-for-loading-incompatible-javascript) by Tim Branyen
-  - Load JS files that aren't wrapped into define calls with the option to set dependencies and the value that should be used by the module.
+   - Load JS files that aren't wrapped into define calls with the option to set dependencies and the value that should be used by the module.
  - [wrap](https://github.com/geddski/wrapjs) by Dave Geddes
-  - Wrap regular scripts as AMD modules.
+   - Wrap regular scripts as AMD modules.
  - [cache](https://github.com/jensarps/AMD-cache) by Jens Arps
-  - Store modules in localStorage
+   - Store modules in localStorage
  - [feature](https://github.com/jensarps/AMD-feature) by Jens Arps
-  - Load different implementations of same functionality by providing an implementation map or feature tests
+   - Load different implementations of same functionality by providing an implementation map or feature tests
 the HTML page is still streaming.
  - [replace](https://github.com/SBoudrias/require.replace) by Simon Boudrias
-  - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
+   - Modify script paths based on a pattern and value specified. (Useful for third-party i18n sdk)
  - [registry](https://github.com/dmkuznetsov/requirejs-registry) by Dmitry Kuznetsov
-  - Wrap for requirejs.config(). Extended work with config.
+   - Wrap for requirejs.config(). Extended work with config.
  - [shim](https://github.com/brettz9/shim/) by Brett Zamir
-  - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
+   - Conditional shim loading, avoiding additional document loads when the feature is already detected as supported
  - [priv](https://github.com/brettz9/asyouwish/tree/master/requirejsPrivPlugin) by Brett Zamir
-  - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
+   - Experimental wrapper for [AsYouWish Firefox add-on](https://github.com/brettz9/asyouwish/) API allowing privileged access to Firefox's internal Addon SDK (also using require() in its own [API](https://addons.mozilla.org/en-US/developers/docs/sdk/latest/)) from regular client-side HTML
  - [namespace](https://github.com/atesgoral/requirejs-namespace-plugin) by Ates Goral
-  - Boilerplate-free creation of nested namespaces.
+   - Boilerplate-free creation of nested namespaces.
  - [rq](https://github.com/asengupta/requirejs-q) by Avishek Sen Gupta
-  - A RequireJS plugin to transparently load modules which return Q promises.
+   - A RequireJS plugin to transparently load modules which return Q promises.
  - [promise](https://github.com/jokeyrhyme/requirejs-promise) by Ron Waldon
-  - This is a plugin for Require.JS that allows modules to resolve asynchronously via jQuery Promises.
+   - This is a plugin for Require.JS that allows modules to resolve asynchronously via jQuery Promises.
  - [promiseme](https://github.com/andreineculau/requirejs-promiseme) by Andrei Neculau
-  - Load async modules that return Promises.
+   - Load async modules that return Promises.
  - [loader](https://github.com/uhray/requirejs-loader-plugin) by Robert Thompson
-  - Load multiple modules into an one object.
+   - Load multiple modules into an one object.
 
 ## <a href="#misc" name="misc">Miscellaneous</a>
  - [locate](https://github.com/atesgoral/requirejs-locate-plugin) by Ates Goral
-  - An experimental Service Locator implementation that doesn't require consumer modules to know about a global Service Registry.
+   - An experimental Service Locator implementation that doesn't require consumer modules to know about a global Service Registry.
  - [proc](https://github.com/gamtiq/amd-proc-plugin) by Denis Sikuler
-  - Loads resource file using specified plugin, applies some procedure/transformation to resource's content and returns result of transformation.
+   - Loads resource file using specified plugin, applies some procedure/transformation to resource's content and returns result of transformation.
  - [view](https://github.com/gamtiq/amd-view-plugin) by Denis Sikuler
-  - Loads text/html file using `text!` plugin, parses and processes dependency directives in the file content, removes/replaces them in the content and loads the specified dependencies before returning result. The "refined" file content will be returned as resource value.
+   - Loads text/html file using `text!` plugin, parses and processes dependency directives in the file content, removes/replaces them in the content and loads the specified dependencies before returning result. The "refined" file content will be returned as resource value.
  - [stub](https://github.com/atesgoral/requirejs-stub) by Ates Goral
-  - Stub loader plugin to completely disable a loader plugin during optimization.
+   - Stub loader plugin to completely disable a loader plugin during optimization.
  - [bower](https://github.com/RodneyEbanks/requirejs-plugin-bower) by Rodney Ebanks
-  - Plugin for creating & loading Path/Shim configurations automatically from bower.json dependencies.
+   - Plugin for creating & loading Path/Shim configurations automatically from bower.json dependencies.
  - [config](https://github.com/RodneyEbanks/requirejs-plugin-config) by Rodney Ebanks
-  - Plugin for obtaining the requirejs.config object.
+   - Plugin for obtaining the requirejs.config object.
  - [rq-dir](https://github.com/dbartholomae/node-rq-dir) by Daniel Bartholomae
-  - Plugin for rescursively requiring files from a directory when using RequireJS in Node.js
+   - Plugin for rescursively requiring files from a directory when using RequireJS in Node.js
  - [lodash-requirejs-loader-plugin](https://github.com/mokkabonna/lodash-requirejs-loader-plugin) by Martin Hansen
-  - Load lodash AMD with **_!map,reduce,flatten** syntax. Avoids build bloat. Optimized loading during development.
+   - Load lodash AMD with **_!map,reduce,flatten** syntax. Avoids build bloat. Optimized loading during development.
