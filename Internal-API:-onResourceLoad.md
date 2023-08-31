@@ -105,3 +105,4 @@ Emil Ajdyna (emil@ajdyna.com)<br>
 Dmitry Grechka (dmitryg@itis.cs.msu.ru)<br>
 Pwn (hi@pwn.buzz)<br>
 Josh Goldberg (joshuakgoldberg@outlook.com)<br>
+David Jordan (david.jordan@elementsuite.com)<br>
